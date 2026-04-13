@@ -1,0 +1,1577 @@
+[
+  {
+    "id": "laptop-001",
+    "name": "TechPro UltraBook 15",
+    "brand": "TechPro",
+    "category": "laptops",
+    "price": 1299,
+    "imageUrl": "/images/products/laptop-001.jpg",
+    "rating": 4.5,
+    "reviewCount": 1247,
+    "summary": "Powerhouse performance in a sleek, premium chassis for demanding professionals.",
+    "description": "The TechPro UltraBook 15 delivers top-tier processing power with its CoreX i9 chip and 32 GB of RAM, making it ideal for multitasking and creative workflows. Its stunning 15.6-inch 2K display brings your work to life with vivid colors and sharp detail. However, the performance comes at the cost of a heavier build and moderate battery life.",
+    "specs": {
+      "processor": "CoreX i9-14800H",
+      "ram": 32,
+      "storage": 1024,
+      "screenSize": 15.6,
+      "batteryLife": 6,
+      "weight": 2.1,
+      "gpu": "NovaTek RTX 4060",
+      "screenResolution": "2560x1440",
+      "os": "Windows 11 Pro"
+    },
+    "pros": [
+      "Exceptional multitasking with 32 GB RAM and fast processor",
+      "Dedicated GPU handles video editing and light gaming",
+      "Large, high-resolution 2K display",
+      "Generous 1 TB SSD storage"
+    ],
+    "cons": [
+      "Heavier than most ultrabooks at 2.1 kg",
+      "Battery life of 6 hours is below average for remote work",
+      "Fan noise is noticeable under heavy load"
+    ],
+    "tags": ["high-performance", "creative-work", "large-screen", "dedicated-gpu", "windows"]
+  },
+  {
+    "id": "laptop-002",
+    "name": "NovaByte AirSlim 14",
+    "brand": "NovaByte",
+    "category": "laptops",
+    "price": 999,
+    "imageUrl": "/images/products/laptop-002.jpg",
+    "rating": 4.3,
+    "reviewCount": 876,
+    "summary": "Ultra-lightweight laptop with all-day battery life, built for life on the go.",
+    "description": "The NovaByte AirSlim 14 weighs just 1.1 kg and lasts up to 14 hours on a single charge, making it the perfect companion for remote workers who move between cafes, co-working spaces, and home. Its fanless design ensures silent operation in any environment. The tradeoff is a less powerful processor and integrated graphics that limit heavier workloads.",
+    "specs": {
+      "processor": "CoreX i5-1340P",
+      "ram": 16,
+      "storage": 512,
+      "screenSize": 14.0,
+      "batteryLife": 14,
+      "weight": 1.1,
+      "gpu": "Integrated Iris Xe",
+      "screenResolution": "1920x1200",
+      "os": "Windows 11 Home"
+    },
+    "pros": [
+      "Exceptional 14-hour battery life for all-day work sessions",
+      "Incredibly lightweight at just 1.1 kg",
+      "Completely silent fanless design",
+      "Comfortable keyboard with 1.5 mm key travel"
+    ],
+    "cons": [
+      "Integrated graphics struggle with demanding creative tasks",
+      "Only 512 GB storage may fill up quickly",
+      "16 GB RAM is not upgradeable"
+    ],
+    "tags": ["ultralight", "long-battery", "portable", "silent", "windows"]
+  },
+  {
+    "id": "laptop-003",
+    "name": "PixelVision ProBook 16",
+    "brand": "PixelVision",
+    "category": "laptops",
+    "price": 1899,
+    "imageUrl": "/images/products/laptop-003.jpg",
+    "rating": 4.7,
+    "reviewCount": 634,
+    "summary": "Studio-grade color accuracy and raw power for creative professionals who accept no compromises.",
+    "description": "The PixelVision ProBook 16 features a breathtaking 16-inch 4K OLED display with factory-calibrated DCI-P3 color coverage, making it the go-to choice for photographers, videographers, and designers. Paired with 64 GB of RAM and a top-end GPU, it handles the most demanding creative suites effortlessly. The premium comes at a steep price and significant weight.",
+    "specs": {
+      "processor": "CoreX i9-14900HX",
+      "ram": 64,
+      "storage": 2048,
+      "screenSize": 16.0,
+      "batteryLife": 5,
+      "weight": 2.4,
+      "gpu": "NovaTek RTX 4080",
+      "screenResolution": "3840x2400",
+      "os": "Windows 11 Pro"
+    },
+    "pros": [
+      "Stunning 4K OLED display with professional color accuracy",
+      "Massive 64 GB RAM and 2 TB storage for large projects",
+      "Powerful RTX 4080 GPU accelerates rendering and exports",
+      "Premium aluminum build quality feels rock-solid"
+    ],
+    "cons": [
+      "Most expensive option at $1,899",
+      "Heavy at 2.4 kg — not ideal for frequent travel",
+      "Poor battery life of only 5 hours"
+    ],
+    "tags": ["premium", "creative-pro", "4k-display", "oled", "high-performance", "windows"]
+  },
+  {
+    "id": "laptop-004",
+    "name": "AirTech ChromeWork 14",
+    "brand": "AirTech",
+    "category": "laptops",
+    "price": 699,
+    "imageUrl": "/images/products/laptop-004.jpg",
+    "rating": 4.0,
+    "reviewCount": 1102,
+    "summary": "Budget-friendly Chromebook with solid build quality and impressive battery for cloud-first workers.",
+    "description": "The AirTech ChromeWork 14 offers a compelling package for remote workers who live in the browser. ChromeOS boots in seconds, stays secure automatically, and the 12-hour battery means fewer trips to the outlet. It handles Google Workspace, Zoom calls, and web apps with ease, though it falls short if you need native desktop applications or heavy local processing.",
+    "specs": {
+      "processor": "MediaTek Kompanio 1380",
+      "ram": 8,
+      "storage": 128,
+      "screenSize": 14.0,
+      "batteryLife": 12,
+      "weight": 1.3,
+      "gpu": "Integrated Mali-G78",
+      "screenResolution": "1920x1080",
+      "os": "ChromeOS"
+    },
+    "pros": [
+      "Most affordable option at $699",
+      "12-hour battery and quick-charging support",
+      "Fast boot times and automatic security updates",
+      "Light at 1.3 kg with a sturdy build"
+    ],
+    "cons": [
+      "Limited to web and Android apps — no native Windows/Mac software",
+      "Only 8 GB RAM can bottleneck with many browser tabs",
+      "128 GB storage is very limited for local files"
+    ],
+    "tags": ["budget", "chromebook", "long-battery", "cloud-first", "portable"]
+  },
+  {
+    "id": "laptop-005",
+    "name": "TechPro StudioEdge M3",
+    "brand": "TechPro",
+    "category": "laptops",
+    "price": 1599,
+    "imageUrl": "/images/products/laptop-005.jpg",
+    "rating": 4.6,
+    "reviewCount": 923,
+    "summary": "macOS powerhouse with unified memory architecture and best-in-class trackpad for seamless workflows.",
+    "description": "The TechPro StudioEdge M3 runs on a custom ARM-based chip with unified memory, delivering blazing performance while sipping power for 11 hours of battery life. The macOS ecosystem integrates beautifully with iPhones and iPads, and the Retina display is crisp for text-heavy work. The downside is a higher price for comparable specs and limited upgrade paths.",
+    "specs": {
+      "processor": "TechPro M3 Pro (12-core)",
+      "ram": 36,
+      "storage": 512,
+      "screenSize": 14.2,
+      "batteryLife": 11,
+      "weight": 1.6,
+      "gpu": "Integrated 18-core GPU",
+      "screenResolution": "3024x1964",
+      "os": "macOS Sequoia"
+    },
+    "pros": [
+      "Outstanding 11-hour battery with high performance",
+      "Retina display with ProMotion 120 Hz refresh rate",
+      "Silent under most workloads thanks to efficient chip",
+      "Excellent trackpad and speaker quality"
+    ],
+    "cons": [
+      "Only 512 GB base storage for the price",
+      "Not compatible with some Windows-only enterprise software",
+      "RAM and storage are not user-upgradeable"
+    ],
+    "tags": ["macos", "arm-chip", "long-battery", "retina-display", "creative-work"]
+  },
+  {
+    "id": "laptop-006",
+    "name": "NovaByte FlexWork 15",
+    "brand": "NovaByte",
+    "category": "laptops",
+    "price": 849,
+    "imageUrl": "/images/products/laptop-006.jpg",
+    "rating": 3.9,
+    "reviewCount": 547,
+    "summary": "Versatile 2-in-1 convertible with touchscreen and stylus support at a mid-range price.",
+    "description": "The NovaByte FlexWork 15 offers a 360-degree hinge that transforms it from laptop to tablet mode, perfect for annotating documents, sketching ideas, or presenting to clients. Its touchscreen and included stylus make it uniquely versatile among work laptops. The convertible design does mean a slightly thicker profile and the hinge adds wobble in laptop mode.",
+    "specs": {
+      "processor": "CoreX i5-1335U",
+      "ram": 16,
+      "storage": 512,
+      "screenSize": 15.6,
+      "batteryLife": 8,
+      "weight": 1.8,
+      "gpu": "Integrated Iris Xe",
+      "screenResolution": "1920x1080",
+      "os": "Windows 11 Home"
+    },
+    "pros": [
+      "Flexible 2-in-1 design with tent, tablet, and laptop modes",
+      "Touchscreen with included stylus for annotation and drawing",
+      "Solid mid-range price for the feature set",
+      "Large 15.6-inch display for comfortable work"
+    ],
+    "cons": [
+      "Hinge wobbles slightly in traditional laptop mode",
+      "Display is only 1080p — competitors offer sharper panels",
+      "Heavier than standard laptops due to convertible mechanism"
+    ],
+    "tags": ["2-in-1", "touchscreen", "stylus", "versatile", "mid-range", "windows"]
+  },
+  {
+    "id": "laptop-007",
+    "name": "AirTech BlastForce 15",
+    "brand": "AirTech",
+    "category": "laptops",
+    "price": 1099,
+    "imageUrl": "/images/products/laptop-007.jpg",
+    "rating": 4.2,
+    "reviewCount": 483,
+    "summary": "Gaming-grade GPU and high-refresh display for gamers who also need a capable work machine.",
+    "description": "The AirTech BlastForce 15 packs a dedicated RTX 4060 GPU and a 144 Hz display into a chassis that stays just portable enough for daily commutes. The fast processor and 16 GB of RAM handle both AAA gaming and productivity workloads without breaking a sweat. The tradeoff is noticeable fan noise under load, a bulky charger, and battery life that drains quickly during gaming sessions.",
+    "specs": {
+      "processor": "CoreX i7-14650HX",
+      "ram": 16,
+      "storage": 512,
+      "screenSize": 15.6,
+      "batteryLife": 5,
+      "weight": 2.3,
+      "gpu": "NovaTek RTX 4060",
+      "screenResolution": "1920x1080",
+      "os": "Windows 11 Home"
+    },
+    "pros": [
+      "Dedicated RTX 4060 GPU handles modern games at high settings",
+      "144 Hz display delivers smooth, responsive gameplay",
+      "Strong multitasking performance with i7 processor",
+      "Per-key RGB keyboard with customizable lighting zones"
+    ],
+    "cons": [
+      "Battery drains in under 3 hours during gaming",
+      "Fan noise is loud under sustained gaming loads",
+      "Bulky 230W power adapter adds travel weight"
+    ],
+    "tags": ["gaming", "dedicated-gpu", "high-refresh", "performance", "windows"]
+  },
+  {
+    "id": "laptop-008",
+    "name": "PixelVision ExecPro 14",
+    "brand": "PixelVision",
+    "category": "laptops",
+    "price": 1199,
+    "imageUrl": "/images/products/laptop-008.jpg",
+    "rating": 4.4,
+    "reviewCount": 612,
+    "summary": "Polished business ultrabook with enterprise security features and a crisp, low-glare display.",
+    "description": "The PixelVision ExecPro 14 is designed for professionals who need a reliable, secure machine for boardrooms and business travel. It features a fingerprint reader, IR face login, and a hardware privacy shutter on the webcam. The anti-glare 2K display is easy on the eyes during long workdays, and the 10-hour battery covers most flights. The integrated graphics and modest RAM limit heavier creative work.",
+    "specs": {
+      "processor": "CoreX i7-1365U",
+      "ram": 16,
+      "storage": 512,
+      "screenSize": 14.0,
+      "batteryLife": 10,
+      "weight": 1.35,
+      "gpu": "Integrated Iris Xe",
+      "screenResolution": "2560x1600",
+      "os": "Windows 11 Pro"
+    },
+    "pros": [
+      "Enterprise-grade security with fingerprint and IR face login",
+      "Anti-glare 2K display reduces eye strain in any lighting",
+      "10-hour battery comfortably covers a full workday",
+      "Lightweight at 1.35 kg with a slim magnesium chassis"
+    ],
+    "cons": [
+      "Integrated graphics cannot handle video editing or gaming",
+      "16 GB RAM is limiting for heavy multitasking",
+      "Only 512 GB storage with no expansion slot"
+    ],
+    "tags": ["business", "ultrabook", "security", "portable", "anti-glare", "windows"]
+  },
+  {
+    "id": "laptop-009",
+    "name": "SoundWave CreatorPad 16",
+    "brand": "SoundWave",
+    "category": "laptops",
+    "price": 949,
+    "imageUrl": "/images/products/laptop-009.jpg",
+    "rating": 4.0,
+    "reviewCount": 318,
+    "summary": "Affordable creative laptop with a color-accurate display and entry-level dedicated GPU.",
+    "description": "The SoundWave CreatorPad 16 gives aspiring creators access to a factory-calibrated sRGB display and a dedicated entry-level GPU at a price that does not sting. The 16-inch screen provides ample workspace for photo editing, illustration, and video projects. The budget GPU handles lighter creative tasks well but chokes on complex 3D renders, and the plastic build does not feel as premium as pricier alternatives.",
+    "specs": {
+      "processor": "CoreX i5-14400H",
+      "ram": 16,
+      "storage": 512,
+      "screenSize": 16.0,
+      "batteryLife": 7,
+      "weight": 2.0,
+      "gpu": "NovaTek RTX 3050",
+      "screenResolution": "1920x1200",
+      "os": "Windows 11 Home"
+    },
+    "pros": [
+      "Factory-calibrated sRGB display for accurate color work",
+      "Dedicated GPU at a sub-$1,000 price point",
+      "Large 16-inch screen provides comfortable editing workspace",
+      "Decent 7-hour battery for light creative sessions on the go"
+    ],
+    "cons": [
+      "Entry-level GPU struggles with 3D rendering and heavy video exports",
+      "Plastic chassis feels less premium than aluminum competitors",
+      "Fan noise ramps up noticeably during GPU-intensive tasks"
+    ],
+    "tags": ["budget-creative", "dedicated-gpu", "large-screen", "color-accurate", "windows"]
+  },
+  {
+    "id": "laptop-010",
+    "name": "AirTech FlipNote 14",
+    "brand": "AirTech",
+    "category": "laptops",
+    "price": 1049,
+    "imageUrl": "/images/products/laptop-010.jpg",
+    "rating": 4.2,
+    "reviewCount": 412,
+    "summary": "Versatile 2-in-1 convertible with a vivid OLED touchscreen and active pen for creative multitaskers.",
+    "description": "The AirTech FlipNote 14 transforms from a traditional laptop into a tablet with its 360-degree hinge and responsive OLED touchscreen. The included active pen with 4,096 pressure levels makes it a natural fit for digital note-taking, sketching, and document annotation. An i7 processor and 16 GB of RAM keep everyday tasks snappy. The convertible design adds weight compared to standard ultrabooks, and the OLED panel drains the battery faster than an LCD would.",
+    "specs": {
+      "processor": "CoreX i7-1360P",
+      "ram": 16,
+      "storage": 512,
+      "screenSize": 14.0,
+      "batteryLife": 7,
+      "weight": 1.5,
+      "gpu": "Integrated Iris Xe",
+      "screenResolution": "2880x1800",
+      "os": "Windows 11 Home"
+    },
+    "pros": [
+      "Vibrant 2.8K OLED touchscreen with deep blacks and wide color gamut",
+      "Included active pen with 4,096 pressure levels for precise input",
+      "Flexible 360-degree hinge for laptop, tent, and tablet modes",
+      "Solid i7 performance for productivity and light creative work"
+    ],
+    "cons": [
+      "OLED display reduces battery life to 7 hours under typical use",
+      "Integrated graphics limit GPU-intensive creative tasks",
+      "Heavier than non-convertible ultrabooks at 1.5 kg"
+    ],
+    "tags": ["2-in-1", "oled", "touchscreen", "stylus", "convertible", "windows"]
+  },
+  {
+    "id": "laptop-011",
+    "name": "NovaByte RapidStrike 15",
+    "brand": "NovaByte",
+    "category": "laptops",
+    "price": 1349,
+    "imageUrl": "/images/products/laptop-011.jpg",
+    "rating": 4.3,
+    "reviewCount": 367,
+    "summary": "Thin gaming ultrabook with a blazing 240 Hz display that blurs the line between work and play.",
+    "description": "The NovaByte RapidStrike 15 squeezes a dedicated RTX 4060 GPU and a 240 Hz 1080p display into a chassis slim enough to pass as a business laptop. The high refresh rate delivers buttery-smooth visuals in competitive shooters, while the i7 processor handles demanding spreadsheets and code compilations during the workday. Keeping the chassis thin means thermal throttling during extended gaming sessions and less bass from the compact speakers.",
+    "specs": {
+      "processor": "CoreX i7-14700H",
+      "ram": 16,
+      "storage": 1024,
+      "screenSize": 15.6,
+      "batteryLife": 5,
+      "weight": 1.85,
+      "gpu": "NovaTek RTX 4060",
+      "screenResolution": "1920x1080",
+      "os": "Windows 11 Home"
+    },
+    "pros": [
+      "Ultra-smooth 240 Hz display ideal for competitive gaming",
+      "Slim 19 mm profile looks professional in meetings",
+      "1 TB SSD provides ample room for games and work files",
+      "Dedicated RTX 4060 GPU handles modern games at high settings"
+    ],
+    "cons": [
+      "Thermal throttling reduces GPU performance during long gaming sessions",
+      "Battery lasts only 5 hours under normal use",
+      "Display is 1080p — less sharp than 2K panels at this price"
+    ],
+    "tags": ["gaming-ultrabook", "high-refresh", "dedicated-gpu", "slim", "windows"]
+  },
+  {
+    "id": "laptop-012",
+    "name": "TechPro DevStation 15",
+    "brand": "TechPro",
+    "category": "laptops",
+    "price": 1149,
+    "imageUrl": "/images/products/laptop-012.jpg",
+    "rating": 4.4,
+    "reviewCount": 294,
+    "summary": "Linux-first developer workstation with upgradeable RAM, matte display, and a keyboard built for marathon coding.",
+    "description": "The TechPro DevStation 15 ships with Ubuntu pre-installed and certified hardware compatibility, eliminating the driver headaches that plague many Linux laptops. The 15.6-inch matte IPS display is easy on the eyes during long coding sessions, and the mechanical-feel keyboard with 1.8 mm travel is a joy to type on. Two SO-DIMM slots allow RAM upgrades up to 64 GB. The tradeoff is a utilitarian plastic design and a GPU that cannot keep up with creative workloads.",
+    "specs": {
+      "processor": "CoreX i7-14650H",
+      "ram": 32,
+      "storage": 1024,
+      "screenSize": 15.6,
+      "batteryLife": 8,
+      "weight": 1.9,
+      "gpu": "Integrated Iris Xe",
+      "screenResolution": "1920x1200",
+      "os": "Ubuntu 24.04 LTS"
+    },
+    "pros": [
+      "Pre-installed Ubuntu with certified hardware support out of the box",
+      "User-upgradeable RAM up to 64 GB via two SO-DIMM slots",
+      "Excellent mechanical-feel keyboard with 1.8 mm travel",
+      "Matte display eliminates reflections in bright environments"
+    ],
+    "cons": [
+      "Integrated graphics are inadequate for GPU-accelerated workloads",
+      "Plastic build feels less premium than aluminum competitors",
+      "Some proprietary software and games are unavailable on Linux"
+    ],
+    "tags": ["linux", "developer", "upgradeable", "matte-display", "coding", "workstation"]
+  },
+  {
+    "id": "laptop-013",
+    "name": "PixelVision JetLite 13",
+    "brand": "PixelVision",
+    "category": "laptops",
+    "price": 879,
+    "imageUrl": "/images/products/laptop-013.jpg",
+    "rating": 4.1,
+    "reviewCount": 508,
+    "summary": "Compact 13-inch ultraportable that slips into any bag and lasts through long-haul flights.",
+    "description": "The PixelVision JetLite 13 is purpose-built for travelers who need a capable laptop that weighs next to nothing. At just 0.97 kg and 13.3 inches, it fits airline tray tables and small cafe desks with ease. The 13-hour battery handles most long-haul flights without a charge. The compact form factor means a smaller screen that feels cramped for multitasking, and the U-series processor cannot match the sustained performance of larger machines.",
+    "specs": {
+      "processor": "CoreX i5-1345U",
+      "ram": 16,
+      "storage": 256,
+      "screenSize": 13.3,
+      "batteryLife": 13,
+      "weight": 0.97,
+      "gpu": "Integrated Iris Xe",
+      "screenResolution": "2560x1600",
+      "os": "Windows 11 Home"
+    },
+    "pros": [
+      "Ultra-compact at 0.97 kg — lightest laptop in the lineup",
+      "13-hour battery handles long-haul flights and full workdays",
+      "Sharp 2K display in a portable 13.3-inch form factor",
+      "Fanless design runs completely silent"
+    ],
+    "cons": [
+      "13.3-inch screen feels cramped for split-screen multitasking",
+      "Only 256 GB storage fills up fast with large files",
+      "U-series processor throttles under sustained heavy workloads"
+    ],
+    "tags": ["ultraportable", "travel", "compact", "long-battery", "lightweight", "windows"]
+  },
+  {
+    "id": "laptop-014",
+    "name": "SoundWave RenderPro 16",
+    "brand": "SoundWave",
+    "category": "laptops",
+    "price": 1399,
+    "imageUrl": "/images/products/laptop-014.jpg",
+    "rating": 4.5,
+    "reviewCount": 221,
+    "summary": "Video editing powerhouse with a high-end GPU, color-accurate display, and fast storage for timeline scrubbing.",
+    "description": "The SoundWave RenderPro 16 is engineered for video editors who need to scrub through 4K timelines and export projects without waiting all day. The RTX 4070 GPU accelerates hardware-based encoding in Premiere Pro and DaVinci Resolve, while the 32 GB of RAM keeps complex multi-track projects responsive. A factory-calibrated DCI-P3 display ensures color fidelity from edit to final output. The high-performance components demand a bulky chassis and generate noticeable fan noise during renders.",
+    "specs": {
+      "processor": "CoreX i7-14700HX",
+      "ram": 32,
+      "storage": 2048,
+      "screenSize": 16.0,
+      "batteryLife": 5,
+      "weight": 2.3,
+      "gpu": "NovaTek RTX 4070",
+      "screenResolution": "2560x1600",
+      "os": "Windows 11 Pro"
+    },
+    "pros": [
+      "RTX 4070 GPU dramatically accelerates video encoding and effects",
+      "2 TB SSD provides fast read speeds for smooth timeline scrubbing",
+      "Factory-calibrated DCI-P3 display for color-critical editing",
+      "SD card reader and Thunderbolt 4 ports speed up media import"
+    ],
+    "cons": [
+      "Heavy at 2.3 kg with a large 230W power brick",
+      "Battery lasts only 5 hours during normal use, less during exports",
+      "Fan noise is pronounced during sustained rendering workloads"
+    ],
+    "tags": ["video-editing", "dedicated-gpu", "color-accurate", "high-performance", "large-screen", "windows"]
+  },
+  {
+    "id": "laptop-015",
+    "name": "AirTech EduBook 15",
+    "brand": "AirTech",
+    "category": "laptops",
+    "price": 749,
+    "imageUrl": "/images/products/laptop-015.jpg",
+    "rating": 3.8,
+    "reviewCount": 635,
+    "summary": "Dependable student laptop with a comfortable keyboard, long battery, and a price that respects a student budget.",
+    "description": "The AirTech EduBook 15 is a no-nonsense laptop aimed at students who need a reliable machine for lectures, papers, and video calls without breaking the bank. The 10-hour battery lasts through a full day of classes, and the spill-resistant keyboard adds peace of mind in dorm rooms and cafeterias. An i5 processor and 8 GB of RAM handle word processing, web browsing, and streaming comfortably, but the modest specs show their limits with heavier multitasking or creative software.",
+    "specs": {
+      "processor": "CoreX i5-1335U",
+      "ram": 8,
+      "storage": 256,
+      "screenSize": 15.6,
+      "batteryLife": 10,
+      "weight": 1.7,
+      "gpu": "Integrated Iris Xe",
+      "screenResolution": "1920x1080",
+      "os": "Windows 11 Home"
+    },
+    "pros": [
+      "Affordable at $749 — well-suited for student budgets",
+      "10-hour battery lasts through a full day of lectures",
+      "Spill-resistant keyboard adds durability for campus life",
+      "Large 15.6-inch 1080p display is comfortable for reading and writing"
+    ],
+    "cons": [
+      "Only 8 GB RAM struggles with many open tabs and apps",
+      "256 GB storage requires careful file management or external drives",
+      "Plastic build and 1080p display feel basic compared to pricier peers"
+    ],
+    "tags": ["student", "budget", "long-battery", "durable", "value", "windows"]
+  },
+  {
+    "id": "smartphone-001",
+    "name": "PixelVision CamPro 8",
+    "brand": "PixelVision",
+    "category": "smartphones",
+    "price": 1099,
+    "imageUrl": "/images/products/smartphone-001.jpg",
+    "rating": 4.6,
+    "reviewCount": 1089,
+    "summary": "Flagship camera system with computational photography that rivals dedicated cameras.",
+    "description": "The PixelVision CamPro 8 is built around its triple-lens 200 MP camera system with advanced AI processing, delivering stunning photos in any lighting condition. Night mode, astrophotography, and 8K video recording make it a photographer's dream phone. The camera excellence does come with a premium price tag and the large sensor array makes the phone slightly bulkier.",
+    "specs": {
+      "mainCamera": "200 MP triple lens (wide + ultrawide + 5x telephoto)",
+      "frontCamera": "32 MP with autofocus",
+      "storage": 256,
+      "batteryCapacity": 4700,
+      "screenSize": 6.7,
+      "processor": "Zenith 9 Gen 3",
+      "ram": 12,
+      "waterRating": "IP68",
+      "os": "Android 16"
+    },
+    "pros": [
+      "Best-in-class 200 MP camera with exceptional low-light performance",
+      "8K video recording with optical image stabilization",
+      "Bright 6.7-inch AMOLED display with 120 Hz refresh rate",
+      "7 years of OS and security updates"
+    ],
+    "cons": [
+      "Premium price at $1,099",
+      "Camera bump makes the phone wobble on flat surfaces",
+      "Battery life is average despite 4,700 mAh capacity"
+    ],
+    "tags": ["flagship-camera", "computational-photography", "8k-video", "android", "premium"]
+  },
+  {
+    "id": "smartphone-002",
+    "name": "NovaByte Lens 12",
+    "brand": "NovaByte",
+    "category": "smartphones",
+    "price": 799,
+    "imageUrl": "/images/products/smartphone-002.jpg",
+    "rating": 4.3,
+    "reviewCount": 762,
+    "summary": "Well-balanced camera phone with generous storage and fast charging at a competitive price.",
+    "description": "The NovaByte Lens 12 strikes an excellent balance between camera quality, battery life, and price. Its 108 MP main sensor captures detailed photos, and the 512 GB storage means you never have to delete anything. Fast 65W charging gets you from zero to full in under 40 minutes. The camera, while very good, does not quite match the computational processing of pricier flagships.",
+    "specs": {
+      "mainCamera": "108 MP dual lens (wide + 3x telephoto)",
+      "frontCamera": "16 MP fixed focus",
+      "storage": 512,
+      "batteryCapacity": 5000,
+      "screenSize": 6.5,
+      "processor": "Zenith 8+ Gen 1",
+      "ram": 8,
+      "waterRating": "IP67",
+      "os": "Android 16"
+    },
+    "pros": [
+      "Generous 512 GB storage at a mid-range price",
+      "65W fast charging fills the battery in under 40 minutes",
+      "5,000 mAh battery easily lasts a full day",
+      "Clean software experience with minimal bloatware"
+    ],
+    "cons": [
+      "Night mode photos are noticeably softer than top flagships",
+      "No ultrawide camera lens limits versatility",
+      "Front camera lacks autofocus for video calls"
+    ],
+    "tags": ["value-camera", "fast-charging", "large-storage", "android", "mid-range"]
+  },
+  {
+    "id": "smartphone-003",
+    "name": "AirTech iVista 16 Pro",
+    "brand": "AirTech",
+    "category": "smartphones",
+    "price": 1199,
+    "imageUrl": "/images/products/smartphone-003.jpg",
+    "rating": 4.5,
+    "reviewCount": 1183,
+    "summary": "Premium iOS experience with ProRAW camera, cinematic video, and unmatched ecosystem integration.",
+    "description": "The AirTech iVista 16 Pro pairs a versatile 48 MP triple-camera system with ProRAW and ProRes video support, giving photographers and videographers unparalleled creative control on a phone. The tight integration with AirTech laptops, tablets, and wearables creates a seamless workflow. It is the most expensive option and the iOS ecosystem can feel restrictive for some users.",
+    "specs": {
+      "mainCamera": "48 MP triple lens (wide + ultrawide + 5x telephoto)",
+      "frontCamera": "12 MP TrueDepth with autofocus",
+      "storage": 256,
+      "batteryCapacity": 4685,
+      "screenSize": 6.3,
+      "processor": "AirTech A19 Pro",
+      "ram": 8,
+      "waterRating": "IP68",
+      "os": "iOS 19"
+    },
+    "pros": [
+      "ProRAW and ProRes give professional-grade control over photos and video",
+      "Best-in-class video recording with cinematic mode",
+      "Seamless integration with AirTech ecosystem devices",
+      "Industry-leading 6 years of software support"
+    ],
+    "cons": [
+      "Most expensive smartphone option at $1,199",
+      "Only 256 GB storage with no expandable option",
+      "Smaller 6.3-inch screen than most competitors"
+    ],
+    "tags": ["ios", "pro-camera", "video-focused", "ecosystem", "premium"]
+  },
+  {
+    "id": "smartphone-004",
+    "name": "TechPro SnapShot Z",
+    "brand": "TechPro",
+    "category": "smartphones",
+    "price": 599,
+    "imageUrl": "/images/products/smartphone-004.jpg",
+    "rating": 4.1,
+    "reviewCount": 438,
+    "summary": "Surprisingly capable camera and massive battery in an affordable, no-nonsense package.",
+    "description": "The TechPro SnapShot Z proves that a good camera phone does not have to break the bank. Its 64 MP sensor with optical stabilization captures sharp, vibrant photos in daylight, and the enormous 6,000 mAh battery means two-day battery life for moderate users. The tradeoff is a heavier build, slower processor, and a camera that struggles in challenging lighting.",
+    "specs": {
+      "mainCamera": "64 MP dual lens (wide + macro)",
+      "frontCamera": "8 MP fixed focus",
+      "storage": 128,
+      "batteryCapacity": 6000,
+      "screenSize": 6.6,
+      "processor": "Zenith 7 Gen 2",
+      "ram": 6,
+      "waterRating": "IP54",
+      "os": "Android 15"
+    },
+    "pros": [
+      "Massive 6,000 mAh battery lasts up to two days",
+      "Very affordable at $599 with a capable main camera",
+      "Optical image stabilization at this price point is rare",
+      "Headphone jack and microSD card slot included"
+    ],
+    "cons": [
+      "Camera struggles significantly in low light",
+      "Heavier and thicker than competitors due to large battery",
+      "Only IP54 rating — not suitable for submersion"
+    ],
+    "tags": ["budget-camera", "long-battery", "value", "android", "expandable-storage"]
+  },
+  {
+    "id": "smartphone-005",
+    "name": "PixelVision NightOwl 5",
+    "brand": "PixelVision",
+    "category": "smartphones",
+    "price": 899,
+    "imageUrl": "/images/products/smartphone-005.jpg",
+    "rating": 4.4,
+    "reviewCount": 651,
+    "summary": "Dedicated night photography mode and large sensor deliver exceptional low-light shots.",
+    "description": "The PixelVision NightOwl 5 features an oversized 1-inch main sensor that captures dramatically more light than standard phone cameras, making it the king of low-light and indoor photography. AI-powered scene detection automatically optimizes settings for tricky conditions. Daytime photos, while good, lack the punch and color science of some competitors, and the large sensor adds thickness.",
+    "specs": {
+      "mainCamera": "50 MP 1-inch sensor (wide + ultrawide)",
+      "frontCamera": "24 MP with autofocus",
+      "storage": 256,
+      "batteryCapacity": 5200,
+      "screenSize": 6.5,
+      "processor": "Zenith 9 Gen 2",
+      "ram": 12,
+      "waterRating": "IP68",
+      "os": "Android 16"
+    },
+    "pros": [
+      "1-inch sensor captures stunning low-light and night photos",
+      "Excellent 24 MP front camera for selfies and video calls",
+      "Large 5,200 mAh battery for all-day use",
+      "Premium build with Gorilla Glass Victus 3"
+    ],
+    "cons": [
+      "Daytime color science is less vibrant than competitors",
+      "Phone is thicker than average due to large sensor",
+      "No telephoto lens limits zoom capabilities"
+    ],
+    "tags": ["night-photography", "large-sensor", "low-light", "android", "premium"]
+  },
+  {
+    "id": "smartphone-006",
+    "name": "SoundWave CallClear 10",
+    "brand": "SoundWave",
+    "category": "smartphones",
+    "price": 449,
+    "imageUrl": "/images/products/smartphone-006.jpg",
+    "rating": 3.8,
+    "reviewCount": 289,
+    "summary": "Best-in-class call quality and speakers with a decent camera for the budget-conscious buyer.",
+    "description": "The SoundWave CallClear 10 prioritizes audio with dual front-facing speakers, advanced noise-canceling microphones, and HD Voice support, making it ideal for people who spend hours on calls. The 50 MP camera is competent for social media sharing and casual photography. However, the display and processing power are a step behind phones at this price.",
+    "specs": {
+      "mainCamera": "50 MP single lens (wide)",
+      "frontCamera": "8 MP fixed focus",
+      "storage": 128,
+      "batteryCapacity": 4500,
+      "screenSize": 6.4,
+      "processor": "Zenith 6 Gen 3",
+      "ram": 6,
+      "waterRating": "IP52",
+      "os": "Android 15"
+    },
+    "pros": [
+      "Outstanding call quality with noise-canceling mics",
+      "Dual front-facing stereo speakers are loud and clear",
+      "Most affordable smartphone option at $449",
+      "Lightweight and comfortable to hold for long calls"
+    ],
+    "cons": [
+      "Camera is basic — single lens with no optical zoom",
+      "Display is LCD, not AMOLED, with lower brightness",
+      "Only 2 years of guaranteed software updates"
+    ],
+    "tags": ["budget", "call-quality", "speakers", "android", "value"]
+  },
+  {
+    "id": "smartphone-007",
+    "name": "TechPro TrailGuard X1",
+    "brand": "TechPro",
+    "category": "smartphones",
+    "price": 799,
+    "imageUrl": "/images/products/smartphone-007.jpg",
+    "rating": 4.2,
+    "reviewCount": 394,
+    "summary": "Military-grade rugged phone built for hikers, field workers, and anyone who thrives outdoors.",
+    "description": "The TechPro TrailGuard X1 is built to survive drops, dust, extreme temperatures, and submersion that would destroy an ordinary phone. Its reinforced frame meets MIL-STD-810H standards, and the 6,500 mAh battery keeps it running for days in the field. The 48 MP camera captures solid outdoor landscape shots. The rugged design adds significant weight and bulk, and the display is not as vibrant as consumer flagships.",
+    "specs": {
+      "mainCamera": "48 MP dual lens (wide + ultrawide)",
+      "frontCamera": "16 MP fixed focus",
+      "storage": 256,
+      "batteryCapacity": 6500,
+      "screenSize": 6.5,
+      "processor": "Zenith 8 Gen 2",
+      "ram": 8,
+      "waterRating": "IP69K",
+      "os": "Android 16"
+    },
+    "pros": [
+      "MIL-STD-810H rating survives 1.5 m drops onto concrete",
+      "Massive 6,500 mAh battery lasts up to three days of moderate use",
+      "IP69K waterproofing handles high-pressure water jets",
+      "Built-in compass, barometer, and offline GPS for navigation"
+    ],
+    "cons": [
+      "Heaviest phone at 285 g due to reinforced chassis",
+      "LCD display lacks the vibrancy of AMOLED panels",
+      "Slower processor than similarly priced consumer phones"
+    ],
+    "tags": ["rugged", "outdoor", "long-battery", "mil-spec", "android", "durable"]
+  },
+  {
+    "id": "smartphone-008",
+    "name": "NovaByte ProShot 9",
+    "brand": "NovaByte",
+    "category": "smartphones",
+    "price": 949,
+    "imageUrl": "/images/products/smartphone-008.jpg",
+    "rating": 4.5,
+    "reviewCount": 527,
+    "summary": "Photography-first phone with manual controls, RAW capture, and a Leitz-calibrated lens system.",
+    "description": "The NovaByte ProShot 9 is co-engineered with Leitz optics and offers a full manual mode with shutter speed, ISO, and white balance controls that rival a mirrorless camera. Its 50 MP main sensor with variable aperture adapts to different lighting on the fly, and 10x hybrid zoom brings distant subjects close without losing clarity. Video features are basic compared to the photo prowess, and the manual controls have a steep learning curve for casual users.",
+    "specs": {
+      "mainCamera": "50 MP triple lens (wide f/1.4-4.0 + ultrawide + 10x hybrid zoom)",
+      "frontCamera": "20 MP with autofocus",
+      "storage": 256,
+      "batteryCapacity": 4800,
+      "screenSize": 6.6,
+      "processor": "Zenith 9 Gen 2",
+      "ram": 12,
+      "waterRating": "IP68",
+      "os": "Android 16"
+    },
+    "pros": [
+      "Variable aperture lens adapts to any lighting condition",
+      "Full manual photo controls rival dedicated cameras",
+      "10x hybrid zoom with minimal quality loss",
+      "Leitz-calibrated color science produces natural, film-like tones"
+    ],
+    "cons": [
+      "Video recording tops out at 4K 30 fps — no 8K or 4K 60 fps",
+      "Manual mode has a steep learning curve for casual photographers",
+      "Battery life is average at around a day of heavy shooting"
+    ],
+    "tags": ["photography", "manual-controls", "variable-aperture", "android", "premium"]
+  },
+  {
+    "id": "smartphone-009",
+    "name": "AirTech EssentialOne 5",
+    "brand": "AirTech",
+    "category": "smartphones",
+    "price": 649,
+    "imageUrl": "/images/products/smartphone-009.jpg",
+    "rating": 4.0,
+    "reviewCount": 721,
+    "summary": "Reliable mid-range phone with a vivid AMOLED display and clean software at a friendly price.",
+    "description": "The AirTech EssentialOne 5 punches above its weight with a bright 6.6-inch AMOLED display, 90 Hz refresh rate, and 5 years of guaranteed software updates, delivering a polished everyday experience at a budget-friendly price. The 64 MP camera handles daylight and portrait photography well. The tradeoff is a mid-range processor that lags behind in demanding games, average low-light camera quality, and slower 18W charging.",
+    "specs": {
+      "mainCamera": "64 MP dual lens (wide + depth)",
+      "frontCamera": "12 MP fixed focus",
+      "storage": 128,
+      "batteryCapacity": 5000,
+      "screenSize": 6.6,
+      "processor": "Zenith 7 Gen 3",
+      "ram": 6,
+      "waterRating": "IP67",
+      "os": "Android 16"
+    },
+    "pros": [
+      "Vivid AMOLED display with 90 Hz refresh at a budget price",
+      "5 years of guaranteed OS and security updates",
+      "5,000 mAh battery comfortably lasts a full day",
+      "Clean, bloatware-free software experience"
+    ],
+    "cons": [
+      "18W charging is noticeably slower than fast-charging competitors",
+      "Low-light camera performance falls behind mid-range rivals",
+      "Mid-range processor stutters in graphically demanding games"
+    ],
+    "tags": ["budget-friendly", "amoled", "long-updates", "android", "value", "mid-range"]
+  },
+  {
+    "id": "smartphone-010",
+    "name": "NovaByte FoldEdge Z",
+    "brand": "NovaByte",
+    "category": "smartphones",
+    "price": 1049,
+    "imageUrl": "/images/products/smartphone-010.jpg",
+    "rating": 4.2,
+    "reviewCount": 318,
+    "summary": "Foldable phone that opens into a mini tablet, giving you a large screen that fits in your pocket.",
+    "description": "The NovaByte FoldEdge Z unfolds from a standard-sized phone into a 7.6-inch tablet-like display, offering genuine multitasking with split-screen apps and an immersive media experience that no slab phone can match. The hinge mechanism has been tested to 200,000 folds, and a 4.0-inch cover screen handles quick tasks without opening the phone. The foldable design introduces a visible center crease, adds thickness when folded, and the camera system is a step behind phones at this price.",
+    "specs": {
+      "mainCamera": "50 MP dual lens (wide + ultrawide)",
+      "frontCamera": "10 MP fixed focus",
+      "storage": 256,
+      "batteryCapacity": 4400,
+      "screenSize": 7.6,
+      "processor": "Zenith 9 Gen 2",
+      "ram": 12,
+      "waterRating": "IPX8",
+      "os": "Android 16"
+    },
+    "pros": [
+      "7.6-inch inner display unfolds into a true multitasking workspace",
+      "4.0-inch cover screen is usable without opening the phone",
+      "Hinge rated for 200,000 folds for long-term durability",
+      "Flagship processor handles demanding apps and split-screen use"
+    ],
+    "cons": [
+      "Visible center crease is noticeable when viewing content at an angle",
+      "15 mm thick when folded — much bulkier than slab phones",
+      "Camera system is mid-range quality despite the flagship price"
+    ],
+    "tags": ["foldable", "large-screen", "multitasking", "android", "innovative"]
+  },
+  {
+    "id": "smartphone-011",
+    "name": "AirTech iVista Mini 16",
+    "brand": "AirTech",
+    "category": "smartphones",
+    "price": 749,
+    "imageUrl": "/images/products/smartphone-011.jpg",
+    "rating": 4.3,
+    "reviewCount": 584,
+    "summary": "Compact flagship that packs full-size performance into a pocket-friendly 5.8-inch body.",
+    "description": "The AirTech iVista Mini 16 proves that a small phone does not have to mean small compromises. Powered by the same A19 chip as its larger sibling, it delivers flagship speed, a capable 48 MP camera, and tight ecosystem integration in a 5.8-inch form factor that fits comfortably in any hand or pocket. The smaller battery and screen are the inevitable tradeoffs of the compact design, and the single rear camera lacks the versatility of multi-lens setups.",
+    "specs": {
+      "mainCamera": "48 MP single lens (wide with OIS)",
+      "frontCamera": "12 MP TrueDepth with autofocus",
+      "storage": 128,
+      "batteryCapacity": 3600,
+      "screenSize": 5.8,
+      "processor": "AirTech A19",
+      "ram": 6,
+      "waterRating": "IP68",
+      "os": "iOS 19"
+    },
+    "pros": [
+      "Compact 5.8-inch size is easy to use one-handed",
+      "Flagship A19 processor matches larger, pricier phones",
+      "Lightweight at 155 g — barely noticeable in a pocket",
+      "Full iOS ecosystem integration and 6 years of updates"
+    ],
+    "cons": [
+      "3,600 mAh battery barely lasts a full day of heavy use",
+      "Single rear camera lacks ultrawide and telephoto versatility",
+      "Small screen is cramped for video watching and gaming"
+    ],
+    "tags": ["compact", "ios", "flagship", "one-handed", "lightweight"]
+  },
+  {
+    "id": "smartphone-012",
+    "name": "PixelVision VlogStar 7",
+    "brand": "PixelVision",
+    "category": "smartphones",
+    "price": 899,
+    "imageUrl": "/images/products/smartphone-012.jpg",
+    "rating": 4.3,
+    "reviewCount": 412,
+    "summary": "Content creator's phone with 4K 120 fps video, front-facing stereo mics, and a gimbal-like stabilizer.",
+    "description": "The PixelVision VlogStar 7 is designed from the ground up for vloggers and social media creators who shoot primarily on their phone. The 4K 120 fps rear camera and 4K 60 fps front camera both benefit from an advanced electronic gimbal stabilizer that keeps footage smooth during walks and runs. Dual front-facing stereo microphones capture clear, balanced audio without an external mic. Still photography is competent but not class-leading, and the video-first software drains the battery faster than average.",
+    "specs": {
+      "mainCamera": "50 MP dual lens (wide with gimbal OIS + ultrawide)",
+      "frontCamera": "32 MP with autofocus and 4K 60 fps",
+      "storage": 256,
+      "batteryCapacity": 4500,
+      "screenSize": 6.5,
+      "processor": "Zenith 9 Gen 2",
+      "ram": 12,
+      "waterRating": "IP67",
+      "os": "Android 16"
+    },
+    "pros": [
+      "4K 120 fps rear video with gimbal-level electronic stabilization",
+      "Front camera records 4K 60 fps for high-quality vlogging",
+      "Built-in stereo microphones reduce need for external audio gear",
+      "Dedicated video mode with real-time filters and LUT support"
+    ],
+    "cons": [
+      "Still photo quality trails dedicated camera phones at this price",
+      "Heavy video recording drains the 4,500 mAh battery in under 4 hours",
+      "256 GB storage fills up fast with 4K 120 fps footage"
+    ],
+    "tags": ["vlogging", "video-focused", "content-creator", "stabilization", "android"]
+  },
+  {
+    "id": "smartphone-013",
+    "name": "TechPro EnduroMax 6",
+    "brand": "TechPro",
+    "category": "smartphones",
+    "price": 679,
+    "imageUrl": "/images/products/smartphone-013.jpg",
+    "rating": 4.1,
+    "reviewCount": 493,
+    "summary": "Marathon battery life phone built for heavy users who hate reaching for a charger.",
+    "description": "The TechPro EnduroMax 6 packs a massive 7,000 mAh battery into a phone that comfortably lasts two to three days on a single charge for most users. The power-efficient Zenith 7 processor and optimized Android skin squeeze every last minute out of each cycle. A 50 MP camera handles everyday photography, and the large 6.7-inch LCD display is easy on the eyes for extended reading. The enormous battery makes the phone noticeably heavy and thick, and the LCD panel cannot match the vibrancy of AMOLED screens.",
+    "specs": {
+      "mainCamera": "50 MP dual lens (wide + macro)",
+      "frontCamera": "8 MP fixed focus",
+      "storage": 128,
+      "batteryCapacity": 7000,
+      "screenSize": 6.7,
+      "processor": "Zenith 7 Gen 3",
+      "ram": 6,
+      "waterRating": "IP54",
+      "os": "Android 16"
+    },
+    "pros": [
+      "7,000 mAh battery delivers two to three days of use per charge",
+      "18W reverse wireless charging can top up other devices in a pinch",
+      "Large 6.7-inch display is comfortable for reading and media",
+      "Affordable price for the battery capacity and feature set"
+    ],
+    "cons": [
+      "Weighs 228 g — noticeably heavier than most phones",
+      "LCD display lacks the contrast and color pop of AMOLED",
+      "Mid-range processor struggles with graphically demanding games"
+    ],
+    "tags": ["long-battery", "endurance", "value", "android", "large-screen"]
+  },
+  {
+    "id": "smartphone-014",
+    "name": "NovaByte ArenaX 5",
+    "brand": "NovaByte",
+    "category": "smartphones",
+    "price": 849,
+    "imageUrl": "/images/products/smartphone-014.jpg",
+    "rating": 4.2,
+    "reviewCount": 371,
+    "summary": "Gaming-focused phone with shoulder triggers, vapor chamber cooling, and a 165 Hz AMOLED display.",
+    "description": "The NovaByte ArenaX 5 is engineered for mobile gamers who want every competitive advantage. The 165 Hz AMOLED display delivers ultra-smooth visuals, while built-in ultrasonic shoulder triggers provide console-like controls without clip-on accessories. A large vapor chamber cooling system sustains peak performance during extended gaming sessions. The gaming-forward design is bulky and polarizing in appearance, and the camera system is deprioritized compared to similarly priced phones.",
+    "specs": {
+      "mainCamera": "50 MP single lens (wide)",
+      "frontCamera": "16 MP fixed focus",
+      "storage": 256,
+      "batteryCapacity": 5500,
+      "screenSize": 6.8,
+      "processor": "Zenith 9 Gen 3",
+      "ram": 16,
+      "waterRating": "IP54",
+      "os": "Android 16"
+    },
+    "pros": [
+      "165 Hz AMOLED display delivers the smoothest mobile gaming visuals",
+      "Built-in ultrasonic shoulder triggers for competitive advantage",
+      "Vapor chamber cooling sustains peak CPU/GPU performance",
+      "16 GB RAM keeps intensive games running without stutters"
+    ],
+    "cons": [
+      "Single-lens 50 MP camera is basic for the price",
+      "Aggressive gaming aesthetic looks out of place in professional settings",
+      "Weighs 240 g due to cooling system and large battery"
+    ],
+    "tags": ["gaming", "high-refresh", "triggers", "performance", "android"]
+  },
+  {
+    "id": "smartphone-015",
+    "name": "SoundWave EasyTalk S3",
+    "brand": "SoundWave",
+    "category": "smartphones",
+    "price": 549,
+    "imageUrl": "/images/products/smartphone-015.jpg",
+    "rating": 3.9,
+    "reviewCount": 267,
+    "summary": "Senior-friendly smartphone with a simplified interface, large text, SOS button, and hearing-aid compatibility.",
+    "description": "The SoundWave EasyTalk S3 is designed for seniors and anyone who prefers a straightforward phone experience without the complexity of a typical smartphone. A custom launcher presents large, clearly labeled icons and oversized text, while a dedicated SOS button on the side can call emergency contacts with a single long press. Hearing-aid compatible speakers and an extra-loud earpiece ensure clear calls, and the 5,000 mAh battery removes the anxiety of frequent charging. The simplified interface limits app flexibility, and the processor is modest.",
+    "specs": {
+      "mainCamera": "30 MP single lens (wide)",
+      "frontCamera": "8 MP fixed focus",
+      "storage": 64,
+      "batteryCapacity": 5000,
+      "screenSize": 6.5,
+      "processor": "Zenith 6 Gen 2",
+      "ram": 4,
+      "waterRating": "IP54",
+      "os": "Android 15"
+    },
+    "pros": [
+      "Simplified launcher with large icons and oversized text is easy to navigate",
+      "Dedicated SOS button calls emergency contacts with one long press",
+      "Hearing-aid compatible speaker and extra-loud earpiece for clear calls",
+      "5,000 mAh battery provides multi-day standby for light users"
+    ],
+    "cons": [
+      "Simplified interface limits access to some advanced apps and features",
+      "4 GB RAM and entry-level processor feel sluggish with many apps open",
+      "30 MP camera produces acceptable but unremarkable photos"
+    ],
+    "tags": ["senior-friendly", "accessibility", "simple-interface", "sos", "android", "budget"]
+  },
+  {
+    "id": "headphones-001",
+    "name": "SoundWave NoiseShield Pro",
+    "brand": "SoundWave",
+    "category": "headphones",
+    "price": 379,
+    "imageUrl": "/images/products/headphones-001.jpg",
+    "rating": 4.7,
+    "reviewCount": 934,
+    "summary": "Industry-leading active noise cancellation with audiophile-grade sound for total immersion.",
+    "description": "The SoundWave NoiseShield Pro sets the standard for noise cancellation, blocking out airplane engines, subway rumble, and office chatter with remarkable effectiveness. The 40 mm custom drivers deliver rich, detailed sound across all genres. They are bulkier and heavier than many travel headphones, and the premium price is hard to justify if ANC is not your top priority.",
+    "specs": {
+      "driverSize": "40 mm",
+      "noiseCancellation": "active",
+      "batteryLife": 30,
+      "connectivity": "Bluetooth 5.3, 3.5 mm jack",
+      "weight": 280,
+      "foldable": "Yes",
+      "soundProfile": "balanced",
+      "micQuality": "excellent",
+      "formFactor": "over-ear"
+    },
+    "pros": [
+      "Best-in-class active noise cancellation",
+      "30-hour battery life with ANC enabled",
+      "Balanced, detailed sound with custom 40 mm drivers",
+      "Excellent microphone with AI noise reduction for calls"
+    ],
+    "cons": [
+      "Most expensive headphone option at $379",
+      "Heavier at 280 g — noticeable on long commutes",
+      "Over-ear cups get warm in hot weather"
+    ],
+    "tags": ["premium-anc", "over-ear", "audiophile", "bluetooth", "travel"]
+  },
+  {
+    "id": "headphones-002",
+    "name": "AirTech CommuterBuds X",
+    "brand": "AirTech",
+    "category": "headphones",
+    "price": 179,
+    "imageUrl": "/images/products/headphones-002.jpg",
+    "rating": 4.3,
+    "reviewCount": 1156,
+    "summary": "Compact true wireless earbuds with solid ANC and a pocket-friendly charging case.",
+    "description": "The AirTech CommuterBuds X pack active noise cancellation and transparency mode into tiny earbuds that disappear in your ears. The compact case charges via USB-C or wireless charging and provides 24 total hours of listening. Sound quality is impressive for the size, though bass response and soundstage cannot match full-size over-ear headphones.",
+    "specs": {
+      "driverSize": "11 mm",
+      "noiseCancellation": "active",
+      "batteryLife": 7,
+      "connectivity": "Bluetooth 5.3",
+      "weight": 5,
+      "foldable": "No",
+      "soundProfile": "balanced",
+      "micQuality": "good",
+      "formFactor": "in-ear"
+    },
+    "pros": [
+      "Extremely compact and lightweight at 5 g per earbud",
+      "Active noise cancellation is effective for the size",
+      "Wireless charging case provides 24 hours total battery",
+      "IPX4 sweat and splash resistance"
+    ],
+    "cons": [
+      "7-hour battery per charge is shorter than over-ear options",
+      "Bass response is limited by small driver size",
+      "No 3.5 mm wired fallback option"
+    ],
+    "tags": ["true-wireless", "anc", "in-ear", "compact", "commute"]
+  },
+  {
+    "id": "headphones-003",
+    "name": "NovaByte BassRider 600",
+    "brand": "NovaByte",
+    "category": "headphones",
+    "price": 149,
+    "imageUrl": "/images/products/headphones-003.jpg",
+    "rating": 4.1,
+    "reviewCount": 687,
+    "summary": "Thunderous bass and vibrant sound for music lovers who crave energy on every track.",
+    "description": "The NovaByte BassRider 600 delivers deep, punchy bass through oversized 50 mm drivers that make hip-hop, EDM, and pop music come alive. The on-ear design keeps them lighter than over-ear competitors while still providing good passive noise isolation. Audiophiles may find the bass-forward tuning overpowers mids and highs, and the on-ear fit can cause fatigue on longer listening sessions.",
+    "specs": {
+      "driverSize": "50 mm",
+      "noiseCancellation": "passive",
+      "batteryLife": 45,
+      "connectivity": "Bluetooth 5.2, 3.5 mm jack",
+      "weight": 210,
+      "foldable": "Yes",
+      "soundProfile": "bass-heavy",
+      "micQuality": "basic",
+      "formFactor": "on-ear"
+    },
+    "pros": [
+      "Powerful, deep bass from large 50 mm drivers",
+      "Impressive 45-hour battery life",
+      "Foldable and lighter than over-ear at 210 g",
+      "Very affordable at $149 for the sound quality"
+    ],
+    "cons": [
+      "Bass-heavy tuning muddies vocals and instruments",
+      "On-ear pressure can become uncomfortable after 2+ hours",
+      "Microphone quality is basic — not ideal for calls"
+    ],
+    "tags": ["bass-heavy", "on-ear", "long-battery", "budget-friendly", "music"]
+  },
+  {
+    "id": "headphones-004",
+    "name": "TechPro StudioFlat S1",
+    "brand": "TechPro",
+    "category": "headphones",
+    "price": 249,
+    "imageUrl": "/images/products/headphones-004.jpg",
+    "rating": 4.2,
+    "reviewCount": 342,
+    "summary": "Studio-monitor flat response reveals every detail in your music as the artist intended.",
+    "description": "The TechPro StudioFlat S1 is tuned to a reference-flat frequency response, delivering accurate, uncolored sound that reveals details you have never noticed in your favorite songs. Musicians, podcasters, and audio professionals appreciate the honesty of these headphones. The flat profile can sound thin or boring to casual listeners used to boosted bass, and the open-back design leaks sound.",
+    "specs": {
+      "driverSize": "45 mm",
+      "noiseCancellation": "none",
+      "batteryLife": 25,
+      "connectivity": "Bluetooth 5.3, 3.5 mm jack",
+      "weight": 260,
+      "foldable": "No",
+      "soundProfile": "flat",
+      "micQuality": "good",
+      "formFactor": "over-ear"
+    },
+    "pros": [
+      "Reference-flat tuning for accurate audio reproduction",
+      "Comfortable velour ear pads for extended wearing",
+      "High-quality 45 mm beryllium drivers reveal micro-details",
+      "Wired mode with included premium cable for lossless audio"
+    ],
+    "cons": [
+      "No noise cancellation — poor for noisy commutes",
+      "Not foldable and bulky to carry around",
+      "Flat sound profile underwhelms casual listeners"
+    ],
+    "tags": ["studio-monitor", "flat-response", "over-ear", "audiophile", "wired-option"]
+  },
+  {
+    "id": "headphones-005",
+    "name": "PixelVision QuietRide 3",
+    "brand": "PixelVision",
+    "category": "headphones",
+    "price": 299,
+    "imageUrl": "/images/products/headphones-005.jpg",
+    "rating": 4.5,
+    "reviewCount": 814,
+    "summary": "Premium ANC earbuds with multipoint connection and transparency mode designed for daily commuters.",
+    "description": "The PixelVision QuietRide 3 combines strong active noise cancellation with a multipoint Bluetooth connection, letting you seamlessly switch between your phone and laptop during your commute. The transparency mode uses external microphones to let ambient sound through naturally when needed. Battery life per charge is moderate, and the premium in-ear fit may not suit all ear shapes.",
+    "specs": {
+      "driverSize": "12 mm",
+      "noiseCancellation": "active",
+      "batteryLife": 8,
+      "connectivity": "Bluetooth 5.3, multipoint",
+      "weight": 6,
+      "foldable": "No",
+      "soundProfile": "balanced",
+      "micQuality": "excellent",
+      "formFactor": "in-ear"
+    },
+    "pros": [
+      "Multipoint connection switches seamlessly between devices",
+      "Strong ANC effectively blocks commute noise",
+      "Excellent call quality with 6-microphone array",
+      "Comfortable fit with multiple silicone and foam tip sizes"
+    ],
+    "cons": [
+      "8-hour battery is decent but not class-leading",
+      "In-ear fit does not suit everyone's ear canal shape",
+      "Pricier than competing earbuds with similar features"
+    ],
+    "tags": ["anc-earbuds", "multipoint", "commute", "in-ear", "premium"]
+  },
+  {
+    "id": "headphones-006",
+    "name": "AirTech BudgetBand 200",
+    "brand": "AirTech",
+    "category": "headphones",
+    "price": 89,
+    "imageUrl": "/images/products/headphones-006.jpg",
+    "rating": 3.8,
+    "reviewCount": 89,
+    "summary": "No-frills on-ear headphones that deliver reliable sound and comfort at an unbeatable price.",
+    "description": "The AirTech BudgetBand 200 proves you do not need to spend a fortune for a pleasant listening experience on your daily commute. The lightweight on-ear design folds flat for easy storage, and the 35-hour battery means weekly charging at most. Sound quality is warm and enjoyable for casual listening, though it lacks the refinement and features of pricier alternatives.",
+    "specs": {
+      "driverSize": "32 mm",
+      "noiseCancellation": "passive",
+      "batteryLife": 35,
+      "connectivity": "Bluetooth 5.0, 3.5 mm jack",
+      "weight": 165,
+      "foldable": "Yes",
+      "soundProfile": "bass-heavy",
+      "micQuality": "basic",
+      "formFactor": "on-ear"
+    },
+    "pros": [
+      "Incredibly affordable at just $89",
+      "35-hour battery life reduces charging hassle",
+      "Lightest option at 165 g — very comfortable to wear",
+      "Folds flat for easy pocket or bag storage"
+    ],
+    "cons": [
+      "No active noise cancellation",
+      "Bluetooth 5.0 lacks the latest codec support",
+      "Basic microphone picks up background noise on calls"
+    ],
+    "tags": ["budget", "on-ear", "lightweight", "foldable", "long-battery", "value"]
+  },
+  {
+    "id": "headphones-007",
+    "name": "TechPro FitPulse Sport",
+    "brand": "TechPro",
+    "category": "headphones",
+    "price": 179,
+    "imageUrl": "/images/products/headphones-007.jpg",
+    "rating": 4.2,
+    "reviewCount": 463,
+    "summary": "Sweat-proof sport earbuds with secure ear hooks and motivating bass for intense workouts.",
+    "description": "The TechPro FitPulse Sport are engineered for runners, gym-goers, and outdoor athletes who need earbuds that stay locked in no matter how hard the workout. The adjustable ear hooks and three sizes of wingtips ensure a secure fit during sprints and burpees, and the IP67 rating means they survive sweat, rain, and a rinse under the tap. The sport-tuned bass keeps energy high, though audiophiles will find the sound profile lacks detail in the mids and highs.",
+    "specs": {
+      "driverSize": "10 mm",
+      "noiseCancellation": "passive",
+      "batteryLife": 9,
+      "connectivity": "Bluetooth 5.3",
+      "weight": 8,
+      "foldable": "No",
+      "soundProfile": "bass-heavy",
+      "micQuality": "good",
+      "formFactor": "in-ear"
+    },
+    "pros": [
+      "IP67 rating survives heavy sweat, rain, and rinsing",
+      "Secure ear hooks stay in place during intense exercise",
+      "9-hour battery covers even ultra-marathon training sessions",
+      "Quick-charge gives 1 hour of playback from a 5-minute charge"
+    ],
+    "cons": [
+      "Bass-forward tuning sacrifices mid and high detail",
+      "Ear hooks add bulk that may feel awkward when lying down",
+      "No active noise cancellation for gym environments"
+    ],
+    "tags": ["sport", "sweat-proof", "secure-fit", "in-ear", "workout", "bluetooth"]
+  },
+  {
+    "id": "headphones-008",
+    "name": "SoundWave Reference One",
+    "brand": "SoundWave",
+    "category": "headphones",
+    "price": 379,
+    "imageUrl": "/images/products/headphones-008.jpg",
+    "rating": 4.6,
+    "reviewCount": 276,
+    "summary": "Open-back audiophile headphones with planar magnetic drivers for unmatched clarity and soundstage.",
+    "description": "The SoundWave Reference One uses planar magnetic drivers to deliver a wide, airy soundstage and lightning-fast transient response that dynamic drivers simply cannot match. Every instrument occupies its own space in the mix, making these a revelation for jazz, classical, and acoustic music. The open-back design means zero noise isolation, and the wired-first philosophy limits wireless convenience for on-the-go listening.",
+    "specs": {
+      "driverSize": "56 mm planar magnetic",
+      "noiseCancellation": "none",
+      "batteryLife": 20,
+      "connectivity": "Bluetooth 5.3 (LDAC), 3.5 mm jack, 4.4 mm balanced",
+      "weight": 320,
+      "foldable": "No",
+      "soundProfile": "balanced",
+      "micQuality": "good",
+      "formFactor": "over-ear"
+    },
+    "pros": [
+      "Planar magnetic drivers deliver exceptional clarity and speed",
+      "Wide, immersive soundstage ideal for critical listening",
+      "Supports LDAC, 3.5 mm, and 4.4 mm balanced connections",
+      "Premium leather and aluminum build feels luxurious"
+    ],
+    "cons": [
+      "Open-back design leaks all sound — unusable in shared spaces",
+      "Heaviest option at 320 g causes neck fatigue over long sessions",
+      "Not portable — bulky and non-foldable design"
+    ],
+    "tags": ["audiophile", "planar-magnetic", "open-back", "over-ear", "hi-res", "premium"]
+  },
+  {
+    "id": "headphones-009",
+    "name": "NovaByte UrbanGo 350",
+    "brand": "NovaByte",
+    "category": "headphones",
+    "price": 159,
+    "imageUrl": "/images/products/headphones-009.jpg",
+    "rating": 4.0,
+    "reviewCount": 538,
+    "summary": "Lightweight on-ear headphones with effective ANC and a foldable design for daily commuters on a budget.",
+    "description": "The NovaByte UrbanGo 350 brings active noise cancellation to a budget-friendly price point, making noisy buses and trains bearable without spending a fortune. The foldable on-ear design slips easily into a bag, and the 28-hour battery handles a full week of commuting before needing a charge. The ANC is effective for steady low-frequency noise but struggles with voices, and the on-ear fit is less comfortable than over-ear alternatives for extended wear.",
+    "specs": {
+      "driverSize": "35 mm",
+      "noiseCancellation": "active",
+      "batteryLife": 28,
+      "connectivity": "Bluetooth 5.2, 3.5 mm jack",
+      "weight": 195,
+      "foldable": "Yes",
+      "soundProfile": "balanced",
+      "micQuality": "basic",
+      "formFactor": "on-ear"
+    },
+    "pros": [
+      "Active noise cancellation at a budget-friendly price",
+      "28-hour battery lasts a full week of commuting",
+      "Foldable design fits easily in a backpack or purse",
+      "Lightweight at 195 g for comfortable on-the-go use"
+    ],
+    "cons": [
+      "ANC struggles to block voices and irregular sounds",
+      "On-ear pressure becomes uncomfortable after 2+ hours",
+      "Basic microphone quality makes calls sound muffled"
+    ],
+    "tags": ["budget-anc", "on-ear", "foldable", "commute", "lightweight", "value"]
+  },
+  {
+    "id": "headphones-010",
+    "name": "TechPro OpenRun BC",
+    "brand": "TechPro",
+    "category": "headphones",
+    "price": 159,
+    "imageUrl": "/images/products/headphones-010.jpg",
+    "rating": 4.1,
+    "reviewCount": 372,
+    "summary": "Bone conduction headphones that deliver audio through your cheekbones, keeping your ears completely open.",
+    "description": "The TechPro OpenRun BC uses bone conduction technology to transmit sound through vibrations on your cheekbones, leaving your ear canals completely open to hear traffic, conversations, and surroundings. This makes them the safest choice for outdoor runners, cyclists, and anyone who needs full situational awareness. The wraparound titanium band is lightweight and stays secure during vigorous movement. The tradeoff is a noticeable lack of bass depth and a tinny quality at higher volumes compared to traditional headphones, and nearby people can hear faint sound leakage.",
+    "specs": {
+      "driverSize": "bone conduction transducer",
+      "noiseCancellation": "none",
+      "batteryLife": 8,
+      "connectivity": "Bluetooth 5.3",
+      "weight": 29,
+      "foldable": "No",
+      "soundProfile": "mid-forward",
+      "micQuality": "good",
+      "formFactor": "bone-conduction"
+    },
+    "pros": [
+      "Ears remain completely open for full situational awareness",
+      "Ultra-lightweight at 29 g with a secure titanium wraparound fit",
+      "IP67 waterproof rating handles rain, sweat, and quick rinses",
+      "Ideal for outdoor running, cycling, and commuting safely"
+    ],
+    "cons": [
+      "Bass response is significantly weaker than traditional headphones",
+      "Sound leaks to nearby people at moderate and high volumes",
+      "Audio quality feels tinny compared to in-ear or over-ear options"
+    ],
+    "tags": ["bone-conduction", "open-ear", "sport", "safety", "outdoor", "lightweight"]
+  },
+  {
+    "id": "headphones-011",
+    "name": "PixelVision SilentBuds Pro",
+    "brand": "PixelVision",
+    "category": "headphones",
+    "price": 249,
+    "imageUrl": "/images/products/headphones-011.jpg",
+    "rating": 4.4,
+    "reviewCount": 621,
+    "summary": "Premium true wireless earbuds with adaptive ANC, hi-res audio support, and a wireless charging case.",
+    "description": "The PixelVision SilentBuds Pro offer adaptive noise cancellation that automatically adjusts intensity based on your environment, seamlessly switching between a quiet office and a noisy subway. Support for LDAC hi-res audio ensures audiophile-grade streaming quality, and the compact wireless charging case provides 30 total hours of battery. The premium in-ear fit may cause discomfort for some users during extended wear, and the small form factor means the soundstage cannot rival over-ear headphones.",
+    "specs": {
+      "driverSize": "11 mm dual-driver",
+      "noiseCancellation": "active (adaptive)",
+      "batteryLife": 8,
+      "connectivity": "Bluetooth 5.3 (LDAC), multipoint",
+      "weight": 6,
+      "foldable": "No",
+      "soundProfile": "balanced",
+      "micQuality": "excellent",
+      "formFactor": "in-ear"
+    },
+    "pros": [
+      "Adaptive ANC automatically adjusts to your environment",
+      "LDAC support delivers hi-res audio streaming quality",
+      "30-hour total battery with wireless charging case",
+      "Multipoint connection pairs with two devices simultaneously"
+    ],
+    "cons": [
+      "In-ear tips cause ear fatigue for some users after 2+ hours",
+      "Soundstage is narrow compared to over-ear headphones",
+      "Premium price for true wireless earbuds at $249"
+    ],
+    "tags": ["true-wireless", "adaptive-anc", "hi-res", "in-ear", "premium", "multipoint"]
+  },
+  {
+    "id": "headphones-012",
+    "name": "SoundWave MixMaster 200",
+    "brand": "SoundWave",
+    "category": "headphones",
+    "price": 219,
+    "imageUrl": "/images/products/headphones-012.jpg",
+    "rating": 4.3,
+    "reviewCount": 287,
+    "summary": "DJ and monitoring headphones with swiveling ear cups, punchy sound, and a coiled cable for booth use.",
+    "description": "The SoundWave MixMaster 200 is designed for DJs and live monitoring, with a sound signature tuned for beat-matching and a swiveling ear cup that makes single-ear monitoring effortless. The robust build handles the rigors of nightly DJ sets, and the included coiled cable stretches to reach across a booth without tangling. A detachable straight cable is included for studio use. The closed-back design provides decent isolation in loud venues. They are wired-only with no Bluetooth option, and the clamping force that keeps them on during head movement can feel tight during long sessions.",
+    "specs": {
+      "driverSize": "50 mm",
+      "noiseCancellation": "passive",
+      "batteryLife": 0,
+      "connectivity": "3.5 mm jack, 6.35 mm adapter",
+      "weight": 290,
+      "foldable": "Yes",
+      "soundProfile": "bass-heavy",
+      "micQuality": "none",
+      "formFactor": "over-ear"
+    },
+    "pros": [
+      "Swiveling ear cups enable single-ear monitoring for DJs",
+      "Included coiled and straight cables cover booth and studio use",
+      "Punchy bass and clear mids are tuned for beat-matching",
+      "Rugged build survives nightly use in clubs and events"
+    ],
+    "cons": [
+      "Wired-only — no Bluetooth for casual wireless listening",
+      "Strong clamping force feels tight during long sessions",
+      "No built-in microphone for calls or voice chat"
+    ],
+    "tags": ["dj", "monitoring", "wired", "over-ear", "professional", "bass-heavy"]
+  },
+  {
+    "id": "headphones-013",
+    "name": "AirTech KidSafe Plus",
+    "brand": "AirTech",
+    "category": "headphones",
+    "price": 79,
+    "imageUrl": "/images/products/headphones-013.jpg",
+    "rating": 3.9,
+    "reviewCount": 445,
+    "summary": "Volume-limited kids headphones with a durable, colorful build and a sharing port for siblings.",
+    "description": "The AirTech KidSafe Plus limits volume to 85 dB to protect developing ears, meeting WHO safe listening guidelines for children. The lightweight on-ear design features a padded, adjustable headband that fits kids aged 4 to 12, and the reinforced hinges and flexible frame survive drops and rough handling. A built-in share port lets two kids listen from the same device without a splitter. Sound quality is adequate for cartoons, audiobooks, and music, but the volume cap and small drivers mean the audio lacks richness for older listeners.",
+    "specs": {
+      "driverSize": "30 mm",
+      "noiseCancellation": "passive",
+      "batteryLife": 20,
+      "connectivity": "Bluetooth 5.1, 3.5 mm jack",
+      "weight": 150,
+      "foldable": "Yes",
+      "soundProfile": "balanced",
+      "micQuality": "basic",
+      "formFactor": "on-ear"
+    },
+    "pros": [
+      "85 dB volume limit protects children's hearing",
+      "Built-in share port lets two kids listen simultaneously",
+      "Durable, flexible frame survives drops and rough play",
+      "Lightweight at 150 g and adjustable to fit ages 4 to 12"
+    ],
+    "cons": [
+      "85 dB volume cap makes audio sound quiet in noisy environments",
+      "Small 30 mm drivers produce thin, less detailed sound",
+      "On-ear fit can slide off during active play"
+    ],
+    "tags": ["kids", "volume-limited", "safe-listening", "durable", "on-ear", "budget"]
+  },
+  {
+    "id": "headphones-014",
+    "name": "NovaByte StrikeComm 7",
+    "brand": "NovaByte",
+    "category": "headphones",
+    "price": 199,
+    "imageUrl": "/images/products/headphones-014.jpg",
+    "rating": 4.2,
+    "reviewCount": 394,
+    "summary": "Wireless gaming headset with low-latency 2.4 GHz connection, surround sound, and a retractable boom mic.",
+    "description": "The NovaByte StrikeComm 7 is built for PC and console gamers who need reliable, lag-free wireless audio during competitive matches. The 2.4 GHz dongle delivers sub-20 ms latency that Bluetooth cannot match, and the virtual 7.1 surround sound engine helps pinpoint enemy footsteps. A retractable boom microphone with noise-canceling ensures clear team communication. The gaming-centric design and RGB lighting strip look out of place outside gaming, and the closed-back cups trap heat during long sessions.",
+    "specs": {
+      "driverSize": "50 mm",
+      "noiseCancellation": "passive",
+      "batteryLife": 18,
+      "connectivity": "2.4 GHz wireless dongle, Bluetooth 5.2, 3.5 mm jack",
+      "weight": 310,
+      "foldable": "No",
+      "soundProfile": "bass-heavy",
+      "micQuality": "excellent",
+      "formFactor": "over-ear"
+    },
+    "pros": [
+      "Sub-20 ms latency via 2.4 GHz dongle for competitive gaming",
+      "Virtual 7.1 surround sound helps locate in-game audio cues",
+      "Retractable boom mic with noise canceling for clear comms",
+      "Compatible with PC, PlayStation, and Switch via dongle or 3.5 mm"
+    ],
+    "cons": [
+      "Heavy at 310 g and closed-back cups trap heat during marathons",
+      "Gaming-focused design with RGB does not suit everyday public use",
+      "Bass-boosted tuning is less accurate for music and movies"
+    ],
+    "tags": ["gaming", "wireless", "low-latency", "surround-sound", "over-ear", "boom-mic"]
+  },
+  {
+    "id": "headphones-015",
+    "name": "PixelVision DreamBand S",
+    "brand": "PixelVision",
+    "category": "headphones",
+    "price": 129,
+    "imageUrl": "/images/products/headphones-015.jpg",
+    "rating": 3.9,
+    "reviewCount": 312,
+    "summary": "Ultra-thin sleep headphones built into a soft headband for comfortable side-sleeping with white noise or meditation tracks.",
+    "description": "The PixelVision DreamBand S embeds flat, thin speakers inside a breathable fabric headband, letting you fall asleep to music, podcasts, or white noise without the discomfort of earbuds pressing against the pillow. The auto-off sleep timer and Bluetooth connection to the companion app make it a purpose-built sleep aid. The ultra-thin speakers prioritize comfort over audio fidelity, so music sounds muted and lacks bass compared to standard headphones. They are designed exclusively for sleep and meditation — not a viable option for daily listening.",
+    "specs": {
+      "driverSize": "14 mm flat speaker",
+      "noiseCancellation": "passive",
+      "batteryLife": 10,
+      "connectivity": "Bluetooth 5.2",
+      "weight": 45,
+      "foldable": "No",
+      "soundProfile": "mid-forward",
+      "micQuality": "none",
+      "formFactor": "headband"
+    },
+    "pros": [
+      "Thin speakers are comfortable for side and back sleeping",
+      "Breathable fabric headband stays cool throughout the night",
+      "Auto-off sleep timer preserves battery after you fall asleep",
+      "10-hour battery lasts through a full night with time to spare"
+    ],
+    "cons": [
+      "Audio quality is muted and lacks bass — not for music listening",
+      "Headband may shift or slide off during restless sleepers' nights",
+      "No microphone — cannot be used for calls or voice commands"
+    ],
+    "tags": ["sleep", "meditation", "headband", "comfort", "white-noise", "bluetooth"]
+  }
+]

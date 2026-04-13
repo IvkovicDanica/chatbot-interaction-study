@@ -1,0 +1,1577 @@
+[
+  {
+    "id": "laptop-001",
+    "name": "TechPro UltraBook 15",
+    "brand": "TechPro",
+    "category": "laptops",
+    "price": 1299,
+    "imageUrl": "/images/products/laptop-001.jpg",
+    "rating": 4.5,
+    "reviewCount": 1247,
+    "summary": "Izuzetne performanse u elegantnom, premium kucištu za zahtevne profesionalce.",
+    "description": "TechPro UltraBook 15 pruža vrhunsku procesorsku snagu sa CoreX i9 čipom i 32 GB RAM-a, što ga čini idealnim za višezadatkovnost i kreativne radne tokove. Njegov zadivljujući 15,6-inčni 2K ekran oživljava vaš rad živopisnim bojama i oštrim detaljima. Međutim, performanse dolaze po cenu veće težine i umerenog trajanja baterije.",
+    "specs": {
+      "processor": "CoreX i9-14800H",
+      "ram": 32,
+      "storage": 1024,
+      "screenSize": 15.6,
+      "batteryLife": 6,
+      "weight": 2.1,
+      "gpu": "NovaTek RTX 4060",
+      "screenResolution": "2560x1440",
+      "os": "Windows 11 Pro"
+    },
+    "pros": [
+      "Izuzetna višezadatkovnost sa 32 GB RAM-a i brzim procesorom",
+      "Namenski GPU obrađuje video montažu i lakše gejming zadatke",
+      "Veliki ekran visoke rezolucije od 2K",
+      "Velikodušnih 1 TB SSD skladištenja"
+    ],
+    "cons": [
+      "Teži od većine ultrabukova sa 2,1 kg",
+      "Trajanje baterije od 6 sati je ispod proseka za rad na daljinu",
+      "Buka ventilatora je primetna pri velikom opterećenju"
+    ],
+    "tags": ["high-performance", "creative-work", "large-screen", "dedicated-gpu", "windows"]
+  },
+  {
+    "id": "laptop-002",
+    "name": "NovaByte AirSlim 14",
+    "brand": "NovaByte",
+    "category": "laptops",
+    "price": 999,
+    "imageUrl": "/images/products/laptop-002.jpg",
+    "rating": 4.3,
+    "reviewCount": 876,
+    "summary": "Ultralagan laptop sa celodnevnim trajanjem baterije, napravljen za život u pokretu.",
+    "description": "NovaByte AirSlim 14 teži samo 1,1 kg i traje do 14 sati sa jednim punjenjem, što ga čini savršenim pratiocem za zaposlene na daljinu koji se kreću između kafića, coworking prostora i kuće. Njegov dizajn bez ventilatora obezbeđuje tih rad u svakom okruženju. Kompromis je slabiji procesor i integrisana grafika koja ograničava zahtevnije radne zadatke.",
+    "specs": {
+      "processor": "CoreX i5-1340P",
+      "ram": 16,
+      "storage": 512,
+      "screenSize": 14.0,
+      "batteryLife": 14,
+      "weight": 1.1,
+      "gpu": "Integrated Iris Xe",
+      "screenResolution": "1920x1200",
+      "os": "Windows 11 Home"
+    },
+    "pros": [
+      "Izuzetno trajanje baterije od 14 sati za celodnevne radne sesije",
+      "Neverovatno lagan sa samo 1,1 kg",
+      "Potpuno tih dizajn bez ventilatora",
+      "Udobna tastatura sa hodom tastera od 1,5 mm"
+    ],
+    "cons": [
+      "Integrisana grafika se muči sa zahtevnim kreativnim zadacima",
+      "Samo 512 GB skladištenja može se brzo popuniti",
+      "16 GB RAM-a nije nadogradivo"
+    ],
+    "tags": ["ultralight", "long-battery", "portable", "silent", "windows"]
+  },
+  {
+    "id": "laptop-003",
+    "name": "PixelVision ProBook 16",
+    "brand": "PixelVision",
+    "category": "laptops",
+    "price": 1899,
+    "imageUrl": "/images/products/laptop-003.jpg",
+    "rating": 4.7,
+    "reviewCount": 634,
+    "summary": "Studijska preciznost boja i sirova snaga za kreativne profesionalce koji ne prihvataju kompromise.",
+    "description": "PixelVision ProBook 16 ima zapanjujući 16-inčni 4K OLED ekran sa fabrički kalibrisanom DCI-P3 pokrivenošću boja, što ga čini prvim izborom za fotografe, snimatelje i dizajnere. U kombinaciji sa 64 GB RAM-a i vrhunskim GPU-om, bez napora obrađuje i najzahtevnije kreativne programe. Premium dolazi po visokoj ceni i značajnoj težini.",
+    "specs": {
+      "processor": "CoreX i9-14900HX",
+      "ram": 64,
+      "storage": 2048,
+      "screenSize": 16.0,
+      "batteryLife": 5,
+      "weight": 2.4,
+      "gpu": "NovaTek RTX 4080",
+      "screenResolution": "3840x2400",
+      "os": "Windows 11 Pro"
+    },
+    "pros": [
+      "Zapanjujući 4K OLED ekran sa profesionalnom preciznošću boja",
+      "Masivnih 64 GB RAM-a i 2 TB skladištenja za velike projekte",
+      "Moćan RTX 4080 GPU ubrzava renderovanje i izvoz",
+      "Premium aluminijumska konstrukcija deluje čvrsto kao stena"
+    ],
+    "cons": [
+      "Najskuplja opcija po ceni od 1.899 $",
+      "Težak sa 2,4 kg — nije idealan za česta putovanja",
+      "Slabo trajanje baterije od samo 5 sati"
+    ],
+    "tags": ["premium", "creative-pro", "4k-display", "oled", "high-performance", "windows"]
+  },
+  {
+    "id": "laptop-004",
+    "name": "AirTech ChromeWork 14",
+    "brand": "AirTech",
+    "category": "laptops",
+    "price": 699,
+    "imageUrl": "/images/products/laptop-004.jpg",
+    "rating": 4.0,
+    "reviewCount": 1102,
+    "summary": "Pristupačan Chromebook sa solidnom izradom i impresivnom baterijom za korisnike orijentisane ka oblaku.",
+    "description": "AirTech ChromeWork 14 nudi ubedljiv paket za zaposlene na daljinu koji žive u pretraživaču. ChromeOS se pokreće za par sekundi, automatski se ažurira i baterija od 12 sati znači manje odlazaka do utičnice. S lakoćom obrađuje Google Workspace, Zoom pozive i veb aplikacije, ali zaostaje ako vam trebaju lokalne desktop aplikacije ili intenzivna lokalna obrada.",
+    "specs": {
+      "processor": "MediaTek Kompanio 1380",
+      "ram": 8,
+      "storage": 128,
+      "screenSize": 14.0,
+      "batteryLife": 12,
+      "weight": 1.3,
+      "gpu": "Integrated Mali-G78",
+      "screenResolution": "1920x1080",
+      "os": "ChromeOS"
+    },
+    "pros": [
+      "Najpristupačnija opcija po ceni od 699 $",
+      "Baterija od 12 sati i podrška za brzo punjenje",
+      "Brzo pokretanje i automatska bezbednosna ažuriranja",
+      "Lagan sa 1,3 kg i čvrstom izradom"
+    ],
+    "cons": [
+      "Ograničen na veb i Android aplikacije — bez Windows/Mac softvera",
+      "Samo 8 GB RAM-a može biti usko grlo sa mnogo tabova u pretraživaču",
+      "128 GB skladištenja je veoma ograničeno za lokalne fajlove"
+    ],
+    "tags": ["budget", "chromebook", "long-battery", "cloud-first", "portable"]
+  },
+  {
+    "id": "laptop-005",
+    "name": "TechPro StudioEdge M3",
+    "brand": "TechPro",
+    "category": "laptops",
+    "price": 1599,
+    "imageUrl": "/images/products/laptop-005.jpg",
+    "rating": 4.6,
+    "reviewCount": 923,
+    "summary": "macOS zver sa objedinjenom memorijskom arhitekturom i najboljim trekpedom za besprekorne radne tokove.",
+    "description": "TechPro StudioEdge M3 radi na prilagođenom ARM čipu sa objedinjenom memorijom, pružajući blistave performanse uz štedljivo trošenje energije za 11 sati trajanja baterije. macOS ekosistem se besprekorno integriše sa iPhone i iPad uređajima, a Retina ekran je oštar za rad sa mnogo teksta. Mana je viša cena za uporedive specifikacije i ograničene mogućnosti nadogradnje.",
+    "specs": {
+      "processor": "TechPro M3 Pro (12-core)",
+      "ram": 36,
+      "storage": 512,
+      "screenSize": 14.2,
+      "batteryLife": 11,
+      "weight": 1.6,
+      "gpu": "Integrated 18-core GPU",
+      "screenResolution": "3024x1964",
+      "os": "macOS Sequoia"
+    },
+    "pros": [
+      "Izvanredno trajanje baterije od 11 sati uz visoke performanse",
+      "Retina ekran sa ProMotion osvežavanjem od 120 Hz",
+      "Tih pri većini radnih opterećenja zahvaljujući efikasnom čipu",
+      "Odličan trekped i kvalitet zvučnika"
+    ],
+    "cons": [
+      "Samo 512 GB osnovnog skladištenja za tu cenu",
+      "Nije kompatibilan sa nekim softverom namenjenim isključivo za Windows",
+      "RAM i skladištenje nisu nadogradivi od strane korisnika"
+    ],
+    "tags": ["macos", "arm-chip", "long-battery", "retina-display", "creative-work"]
+  },
+  {
+    "id": "laptop-006",
+    "name": "NovaByte FlexWork 15",
+    "brand": "NovaByte",
+    "category": "laptops",
+    "price": 849,
+    "imageUrl": "/images/products/laptop-006.jpg",
+    "rating": 3.9,
+    "reviewCount": 547,
+    "summary": "Svestrani 2-u-1 konvertibilni laptop sa ekranom na dodir i podrškom za olovku po srednjoj ceni.",
+    "description": "NovaByte FlexWork 15 nudi šarku od 360 stepeni koja ga transformiše iz laptopa u tablet režim, savršen za anotiranje dokumenata, skiciranje ideja ili prezentaciju klijentima. Njegov ekran na dodir i priložena olovka čine ga jedinstveno svestranim među radnim laptopovima. Konvertibilni dizajn znači nešto deblji profil, a šarka dodaje klimanje u laptop režimu.",
+    "specs": {
+      "processor": "CoreX i5-1335U",
+      "ram": 16,
+      "storage": 512,
+      "screenSize": 15.6,
+      "batteryLife": 8,
+      "weight": 1.8,
+      "gpu": "Integrated Iris Xe",
+      "screenResolution": "1920x1080",
+      "os": "Windows 11 Home"
+    },
+    "pros": [
+      "Fleksibilan 2-u-1 dizajn sa šator, tablet i laptop režimima",
+      "Ekran na dodir sa priloženom olovkom za anotiranje i crtanje",
+      "Solidna srednja cena za ponuđeni set funkcija",
+      "Veliki ekran od 15,6 inča za udoban rad"
+    ],
+    "cons": [
+      "Šarka se blago klima u tradicionalnom laptop režimu",
+      "Ekran je samo 1080p — konkurenti nude oštrije panele",
+      "Teži od standardnih laptopova zbog konvertibilnog mehanizma"
+    ],
+    "tags": ["2-in-1", "touchscreen", "stylus", "versatile", "mid-range", "windows"]
+  },
+  {
+    "id": "laptop-007",
+    "name": "AirTech BlastForce 15",
+    "brand": "AirTech",
+    "category": "laptops",
+    "price": 1099,
+    "imageUrl": "/images/products/laptop-007.jpg",
+    "rating": 4.2,
+    "reviewCount": 483,
+    "summary": "GPU gejming klase i ekran sa visokim osvežavanjem za gejmere kojima treba i sposoban radni laptop.",
+    "description": "AirTech BlastForce 15 pakuje namenski RTX 4060 GPU i ekran od 144 Hz u kućište koje je dovoljno prenosivo za svakodnevna putovanja. Brz procesor i 16 GB RAM-a obrađuju i AAA igre i produktivne zadatke bez ikakvih problema. Kompromis je primetna buka ventilatora pod opterećenjem, kabasti punjač i baterija koja se brzo troši tokom gejming sesija.",
+    "specs": {
+      "processor": "CoreX i7-14650HX",
+      "ram": 16,
+      "storage": 512,
+      "screenSize": 15.6,
+      "batteryLife": 5,
+      "weight": 2.3,
+      "gpu": "NovaTek RTX 4060",
+      "screenResolution": "1920x1080",
+      "os": "Windows 11 Home"
+    },
+    "pros": [
+      "Namenski RTX 4060 GPU pokreće moderne igre na visokim podešavanjima",
+      "Ekran od 144 Hz pruža glatku i responzivnu igru",
+      "Snažne performanse višezadatkovnosti sa i7 procesorom",
+      "RGB tastatura po tasteru sa prilagodljivim zonama osvetljenja"
+    ],
+    "cons": [
+      "Baterija se istroši za manje od 3 sata tokom igranja",
+      "Buka ventilatora je glasna pri dugotrajnom gejmingu",
+      "Kabasti adapter za napajanje od 230W dodaje težinu za putovanja"
+    ],
+    "tags": ["gaming", "dedicated-gpu", "high-refresh", "performance", "windows"]
+  },
+  {
+    "id": "laptop-008",
+    "name": "PixelVision ExecPro 14",
+    "brand": "PixelVision",
+    "category": "laptops",
+    "price": 1199,
+    "imageUrl": "/images/products/laptop-008.jpg",
+    "rating": 4.4,
+    "reviewCount": 612,
+    "summary": "Uglađen poslovni ultrabuk sa sigurnosnim funkcijama za preduzeća i oštrim ekranom bez odsjaja.",
+    "description": "PixelVision ExecPro 14 je dizajniran za profesionalce kojima treba pouzdan i bezbedan laptop za konferencijske sale i poslovna putovanja. Ima čitač otiska prsta, IR prijavu licem i hardverski poklopac za privatnost na veb kameri. Anti-glare 2K ekran je blag za oči tokom dugih radnih dana, a baterija od 10 sati pokriva većinu letova. Integrisana grafika i skroman RAM ograničavaju zahtevniji kreativni rad.",
+    "specs": {
+      "processor": "CoreX i7-1365U",
+      "ram": 16,
+      "storage": 512,
+      "screenSize": 14.0,
+      "batteryLife": 10,
+      "weight": 1.35,
+      "gpu": "Integrated Iris Xe",
+      "screenResolution": "2560x1600",
+      "os": "Windows 11 Pro"
+    },
+    "pros": [
+      "Bezbednost poslovne klase sa otiskom prsta i IR prijavom licem",
+      "Anti-glare 2K ekran smanjuje zamor očiju u svakom osvetljenju",
+      "Baterija od 10 sati udobno pokriva ceo radni dan",
+      "Lagan sa 1,35 kg i tankim magnezijumskim kućištem"
+    ],
+    "cons": [
+      "Integrisana grafika ne može da podnese video montažu ili gejming",
+      "16 GB RAM-a je ograničavajuće za intenzivnu višezadatkovnost",
+      "Samo 512 GB skladištenja bez slota za proširenje"
+    ],
+    "tags": ["business", "ultrabook", "security", "portable", "anti-glare", "windows"]
+  },
+  {
+    "id": "laptop-009",
+    "name": "SoundWave CreatorPad 16",
+    "brand": "SoundWave",
+    "category": "laptops",
+    "price": 949,
+    "imageUrl": "/images/products/laptop-009.jpg",
+    "rating": 4.0,
+    "reviewCount": 318,
+    "summary": "Pristupačan kreativni laptop sa ekranom vernih boja i namenskim GPU-om početnog nivoa.",
+    "description": "SoundWave CreatorPad 16 daje kreativcima početnicima pristup fabrički kalibrisanom sRGB ekranu i namenskom GPU-u početnog nivoa po pristupačnoj ceni. Ekran od 16 inča pruža dovoljno radnog prostora za obradu fotografija, ilustraciju i video projekte. Budžetni GPU dobro obrađuje lakše kreativne zadatke, ali se muči sa složenim 3D renderovanjem, a plastično kućište ne deluje tako premijum kao skuplje alternative.",
+    "specs": {
+      "processor": "CoreX i5-14400H",
+      "ram": 16,
+      "storage": 512,
+      "screenSize": 16.0,
+      "batteryLife": 7,
+      "weight": 2.0,
+      "gpu": "NovaTek RTX 3050",
+      "screenResolution": "1920x1200",
+      "os": "Windows 11 Home"
+    },
+    "pros": [
+      "Fabrički kalibrisan sRGB ekran za precizan rad sa bojama",
+      "Namenski GPU po ceni ispod 1.000 $",
+      "Veliki ekran od 16 inča pruža udoban radni prostor za montažu",
+      "Solidnih 7 sati baterije za lakše kreativne sesije u pokretu"
+    ],
+    "cons": [
+      "GPU početnog nivoa se muči sa 3D renderovanjem i zahtevnim video izvozom",
+      "Plastično kućište deluje manje premijum od aluminijumskih konkurenata",
+      "Buka ventilatora se primetno pojačava tokom GPU-intenzivnih zadataka"
+    ],
+    "tags": ["budget-creative", "dedicated-gpu", "large-screen", "color-accurate", "windows"]
+  },
+  {
+    "id": "laptop-010",
+    "name": "AirTech FlipNote 14",
+    "brand": "AirTech",
+    "category": "laptops",
+    "price": 1049,
+    "imageUrl": "/images/products/laptop-010.jpg",
+    "rating": 4.2,
+    "reviewCount": 412,
+    "summary": "Svestrani 2-u-1 konvertibilni laptop sa živopisnim OLED ekranom na dodir i aktivnom olovkom za kreativne multitaskere.",
+    "description": "AirTech FlipNote 14 se transformiše iz tradicionalnog laptopa u tablet pomoću šarke od 360 stepeni i responzivnog OLED ekrana na dodir. Priložena aktivna olovka sa 4.096 nivoa pritiska čini ga prirodnim izborom za digitalno beleženje, skiciranje i anotiranje dokumenata. i7 procesor i 16 GB RAM-a održavaju svakodnevne zadatke brzim. Konvertibilni dizajn dodaje težinu u poređenju sa standardnim ultrabukovima, a OLED panel troši bateriju brže nego LCD.",
+    "specs": {
+      "processor": "CoreX i7-1360P",
+      "ram": 16,
+      "storage": 512,
+      "screenSize": 14.0,
+      "batteryLife": 7,
+      "weight": 1.5,
+      "gpu": "Integrated Iris Xe",
+      "screenResolution": "2880x1800",
+      "os": "Windows 11 Home"
+    },
+    "pros": [
+      "Živopisan 2,8K OLED ekran na dodir sa dubokim crnim tonovima i širokim opsegom boja",
+      "Priložena aktivna olovka sa 4.096 nivoa pritiska za precizan unos",
+      "Fleksibilna šarka od 360 stepeni za laptop, šator i tablet režime",
+      "Solidne i7 performanse za produktivnost i lakši kreativni rad"
+    ],
+    "cons": [
+      "OLED ekran smanjuje trajanje baterije na 7 sati pri tipičnoj upotrebi",
+      "Integrisana grafika ograničava GPU-intenzivne kreativne zadatke",
+      "Teži od nekonvertibilnih ultrabukova sa 1,5 kg"
+    ],
+    "tags": ["2-in-1", "oled", "touchscreen", "stylus", "convertible", "windows"]
+  },
+  {
+    "id": "laptop-011",
+    "name": "NovaByte RapidStrike 15",
+    "brand": "NovaByte",
+    "category": "laptops",
+    "price": 1349,
+    "imageUrl": "/images/products/laptop-011.jpg",
+    "rating": 4.3,
+    "reviewCount": 367,
+    "summary": "Tanki gejming ultrabuk sa blistavim ekranom od 240 Hz koji briše granicu između posla i igre.",
+    "description": "NovaByte RapidStrike 15 smešta namenski RTX 4060 GPU i ekran od 240 Hz 1080p u kućište dovoljno tanko da prođe kao poslovni laptop. Visoka stopa osvežavanja pruža svilenkasto glatke vizuale u kompetitivnim pucačinama, dok i7 procesor obrađuje zahtevne tabele i kompilaciju koda tokom radnog dana. Održavanje tankog kućišta znači termalno prigušivanje tokom dužih gejming sesija i manje basa iz kompaktnih zvučnika.",
+    "specs": {
+      "processor": "CoreX i7-14700H",
+      "ram": 16,
+      "storage": 1024,
+      "screenSize": 15.6,
+      "batteryLife": 5,
+      "weight": 1.85,
+      "gpu": "NovaTek RTX 4060",
+      "screenResolution": "1920x1080",
+      "os": "Windows 11 Home"
+    },
+    "pros": [
+      "Ultraglatan ekran od 240 Hz idealan za kompetitivni gejming",
+      "Tanak profil od 19 mm izgleda profesionalno na sastancima",
+      "1 TB SSD pruža dovoljno prostora za igre i radne fajlove",
+      "Namenski RTX 4060 GPU pokreće moderne igre na visokim podešavanjima"
+    ],
+    "cons": [
+      "Termalno prigušivanje smanjuje GPU performanse tokom dugih gejming sesija",
+      "Baterija traje samo 5 sati pri normalnoj upotrebi",
+      "Ekran je 1080p — manje oštar od 2K panela u ovom cenovnom rangu"
+    ],
+    "tags": ["gaming-ultrabook", "high-refresh", "dedicated-gpu", "slim", "windows"]
+  },
+  {
+    "id": "laptop-012",
+    "name": "TechPro DevStation 15",
+    "brand": "TechPro",
+    "category": "laptops",
+    "price": 1149,
+    "imageUrl": "/images/products/laptop-012.jpg",
+    "rating": 4.4,
+    "reviewCount": 294,
+    "summary": "Radna stanica za programere sa Linux-om, nadogradivim RAM-om, mat ekranom i tastaturom napravljenom za maratonsko kodiranje.",
+    "description": "TechPro DevStation 15 dolazi sa preinstaliranim Ubuntu-om i sertifikovanom hardverskom kompatibilnošću, eliminišući probleme sa drajverima koji muče mnoge Linux laptopove. Mat IPS ekran od 15,6 inča je blag za oči tokom dugih sesija kodiranja, a tastatura sa mehaničkim osećajem i hodom od 1,8 mm je zadovoljstvo za kucanje. Dva SO-DIMM slota omogućavaju nadogradnju RAM-a do 64 GB. Kompromis je utilitaran plastični dizajn i GPU koji ne može da prati kreativne radne zadatke.",
+    "specs": {
+      "processor": "CoreX i7-14650H",
+      "ram": 32,
+      "storage": 1024,
+      "screenSize": 15.6,
+      "batteryLife": 8,
+      "weight": 1.9,
+      "gpu": "Integrated Iris Xe",
+      "screenResolution": "1920x1200",
+      "os": "Ubuntu 24.04 LTS"
+    },
+    "pros": [
+      "Preinstaliran Ubuntu sa sertifikovanom hardverskom podrškom od starta",
+      "Korisnički nadogradiv RAM do 64 GB preko dva SO-DIMM slota",
+      "Odlična tastatura sa mehaničkim osećajem i hodom od 1,8 mm",
+      "Mat ekran eliminiše refleksije u svetlim okruženjima"
+    ],
+    "cons": [
+      "Integrisana grafika je neadekvatna za GPU-ubrzane radne zadatke",
+      "Plastično kućište deluje manje premijum od aluminijumskih konkurenata",
+      "Neki vlasnički softver i igre nisu dostupni na Linux-u"
+    ],
+    "tags": ["linux", "developer", "upgradeable", "matte-display", "coding", "workstation"]
+  },
+  {
+    "id": "laptop-013",
+    "name": "PixelVision JetLite 13",
+    "brand": "PixelVision",
+    "category": "laptops",
+    "price": 879,
+    "imageUrl": "/images/products/laptop-013.jpg",
+    "rating": 4.1,
+    "reviewCount": 508,
+    "summary": "Kompaktan ultraprenosiv laptop od 13 inča koji staje u bilo koju torbu i traje kroz prekookeanske letove.",
+    "description": "PixelVision JetLite 13 je namenski napravljen za putnike kojima treba sposoban laptop koji ne teži skoro ništa. Sa samo 0,97 kg i 13,3 inča, lako staje na avionske stolove i male kafićke stolove. Baterija od 13 sati pokriva većinu prekooceanskih letova bez punjenja. Kompaktni format znači manji ekran koji deluje skučeno za višezadatkovnost, a U-serija procesora ne može da parira trajnim performansama većih mašina.",
+    "specs": {
+      "processor": "CoreX i5-1345U",
+      "ram": 16,
+      "storage": 256,
+      "screenSize": 13.3,
+      "batteryLife": 13,
+      "weight": 0.97,
+      "gpu": "Integrated Iris Xe",
+      "screenResolution": "2560x1600",
+      "os": "Windows 11 Home"
+    },
+    "pros": [
+      "Ultrakompaktan sa 0,97 kg — najlakši laptop u ponudi",
+      "Baterija od 13 sati pokriva prekookeanske letove i cele radne dane",
+      "Oštar 2K ekran u prenosivom formatu od 13,3 inča",
+      "Dizajn bez ventilatora radi potpuno tiho"
+    ],
+    "cons": [
+      "Ekran od 13,3 inča deluje skučeno za rad sa podeljenim ekranom",
+      "Samo 256 GB skladištenja se brzo popuni velikim fajlovima",
+      "Procesor U-serije se prigušuje pri dugotrajnim zahtevnim zadacima"
+    ],
+    "tags": ["ultraportable", "travel", "compact", "long-battery", "lightweight", "windows"]
+  },
+  {
+    "id": "laptop-014",
+    "name": "SoundWave RenderPro 16",
+    "brand": "SoundWave",
+    "category": "laptops",
+    "price": 1399,
+    "imageUrl": "/images/products/laptop-014.jpg",
+    "rating": 4.5,
+    "reviewCount": 221,
+    "summary": "Moćan laptop za video montažu sa vrhunskim GPU-om, ekranom vernih boja i brzim skladištenjem za pregled tajmlajni.",
+    "description": "SoundWave RenderPro 16 je inženjerisan za video montažere koji trebaju da prelistavaju 4K tajmlajne i izvoze projekte bez dugog čekanja. RTX 4070 GPU ubrzava hardversko enkodiranje u Premiere Pro i DaVinci Resolve, dok 32 GB RAM-a održava složene višetračne projekte responzivnim. Fabrički kalibrisan DCI-P3 ekran obezbeđuje vernost boja od montaže do finalnog izlaza. Komponente visokih performansi zahtevaju kabasto kućište i generišu primetnu buku ventilatora tokom renderovanja.",
+    "specs": {
+      "processor": "CoreX i7-14700HX",
+      "ram": 32,
+      "storage": 2048,
+      "screenSize": 16.0,
+      "batteryLife": 5,
+      "weight": 2.3,
+      "gpu": "NovaTek RTX 4070",
+      "screenResolution": "2560x1600",
+      "os": "Windows 11 Pro"
+    },
+    "pros": [
+      "RTX 4070 GPU drastično ubrzava video enkodiranje i efekte",
+      "2 TB SSD pruža brze brzine čitanja za glatko prelistavanje tajmlajni",
+      "Fabrički kalibrisan DCI-P3 ekran za montažu sa kritičnim bojama",
+      "Čitač SD kartica i Thunderbolt 4 portovi ubrzavaju uvoz medija"
+    ],
+    "cons": [
+      "Težak sa 2,3 kg i velikim adapterom za napajanje od 230W",
+      "Baterija traje samo 5 sati pri normalnoj upotrebi, manje tokom izvoza",
+      "Buka ventilatora je izražena tokom dugotrajnog renderovanja"
+    ],
+    "tags": ["video-editing", "dedicated-gpu", "color-accurate", "high-performance", "large-screen", "windows"]
+  },
+  {
+    "id": "laptop-015",
+    "name": "AirTech EduBook 15",
+    "brand": "AirTech",
+    "category": "laptops",
+    "price": 749,
+    "imageUrl": "/images/products/laptop-015.jpg",
+    "rating": 3.8,
+    "reviewCount": 635,
+    "summary": "Pouzdan studentski laptop sa udobnom tastaturom, dugom baterijom i cenom koja poštuje studentski budžet.",
+    "description": "AirTech EduBook 15 je praktičan laptop namenjen studentima kojima treba pouzdana mašina za predavanja, seminarske radove i video pozive bez prevelikog troška. Baterija od 10 sati traje kroz ceo dan nastave, a tastatura otporna na prosipanje pruža mir u studentskim domovima i menzama. i5 procesor i 8 GB RAM-a udobno obrađuju pisanje teksta, pretraživanje interneta i strimovanje, ali skromne specifikacije pokazuju svoja ograničenja pri zahtevnijoj višezadatkovnosti ili kreativnom softveru.",
+    "specs": {
+      "processor": "CoreX i5-1335U",
+      "ram": 8,
+      "storage": 256,
+      "screenSize": 15.6,
+      "batteryLife": 10,
+      "weight": 1.7,
+      "gpu": "Integrated Iris Xe",
+      "screenResolution": "1920x1080",
+      "os": "Windows 11 Home"
+    },
+    "pros": [
+      "Pristupačan po ceni od 749 $ — odlično prilagođen studentskom budžetu",
+      "Baterija od 10 sati traje kroz ceo dan predavanja",
+      "Tastatura otporna na prosipanje dodaje izdržljivost za studentski život",
+      "Veliki 15,6-inčni 1080p ekran je udoban za čitanje i pisanje"
+    ],
+    "cons": [
+      "Samo 8 GB RAM-a se muči sa mnogo otvorenih tabova i aplikacija",
+      "256 GB skladištenja zahteva pažljivo upravljanje fajlovima ili eksterne diskove",
+      "Plastično kućište i 1080p ekran deluju osnovno u poređenju sa skupljim modelima"
+    ],
+    "tags": ["student", "budget", "long-battery", "durable", "value", "windows"]
+  },
+  {
+    "id": "smartphone-001",
+    "name": "PixelVision CamPro 8",
+    "brand": "PixelVision",
+    "category": "smartphones",
+    "price": 1099,
+    "imageUrl": "/images/products/smartphone-001.jpg",
+    "rating": 4.6,
+    "reviewCount": 1089,
+    "summary": "Vodeći sistem kamera sa računarskom fotografijom koja se takmiči sa namenskim fotoaparatima.",
+    "description": "PixelVision CamPro 8 je izgrađen oko svog sistema trostrukih sočiva od 200 MP sa naprednom AI obradom, pružajući zadivljujuće fotografije u bilo kakvim uslovima osvetljenja. Noćni režim, astrofotografija i 8K video snimanje čine ga telefonom iz snova za fotografe. Izvanredan kvalitet kamere dolazi po premijum ceni, a veliki senzor čini telefon nešto kabastijim.",
+    "specs": {
+      "mainCamera": "200 MP triple lens (wide + ultrawide + 5x telephoto)",
+      "frontCamera": "32 MP with autofocus",
+      "storage": 256,
+      "batteryCapacity": 4700,
+      "screenSize": 6.7,
+      "processor": "Zenith 9 Gen 3",
+      "ram": 12,
+      "waterRating": "IP68",
+      "os": "Android 16"
+    },
+    "pros": [
+      "Najbolja kamera u klasi od 200 MP sa izuzetnim performansama u slabom svetlu",
+      "8K video snimanje sa optičkom stabilizacijom slike",
+      "Svetao 6,7-inčni AMOLED ekran sa osvežavanjem od 120 Hz",
+      "7 godina ažuriranja operativnog sistema i bezbednosnih zakrpa"
+    ],
+    "cons": [
+      "Premijum cena od 1.099 $",
+      "Izbočenost kamere čini da se telefon klati na ravnim površinama",
+      "Trajanje baterije je prosečno uprkos kapacitetu od 4.700 mAh"
+    ],
+    "tags": ["flagship-camera", "computational-photography", "8k-video", "android", "premium"]
+  },
+  {
+    "id": "smartphone-002",
+    "name": "NovaByte Lens 12",
+    "brand": "NovaByte",
+    "category": "smartphones",
+    "price": 799,
+    "imageUrl": "/images/products/smartphone-002.jpg",
+    "rating": 4.3,
+    "reviewCount": 762,
+    "summary": "Dobro izbalansiran telefon sa kamerom, velikodušnim skladištenjem i brzim punjenjem po konkurentnoj ceni.",
+    "description": "NovaByte Lens 12 postiže odličan balans između kvaliteta kamere, trajanja baterije i cene. Njegov glavni senzor od 108 MP snima detaljne fotografije, a 512 GB skladištenja znači da nikada ne morate ništa da brišete. Brzo punjenje od 65W vas od nule do punog kapaciteta dovede za manje od 40 minuta. Kamera, iako veoma dobra, ne može baš da parira računarskoj obradi skupljih flagship modela.",
+    "specs": {
+      "mainCamera": "108 MP dual lens (wide + 3x telephoto)",
+      "frontCamera": "16 MP fixed focus",
+      "storage": 512,
+      "batteryCapacity": 5000,
+      "screenSize": 6.5,
+      "processor": "Zenith 8+ Gen 1",
+      "ram": 8,
+      "waterRating": "IP67",
+      "os": "Android 16"
+    },
+    "pros": [
+      "Velikodušnih 512 GB skladištenja po ceni srednjeg ranga",
+      "Brzo punjenje od 65W puni bateriju za manje od 40 minuta",
+      "Baterija od 5.000 mAh lako traje ceo dan",
+      "Čist softverski doživljaj sa minimalnim nepotrebnim aplikacijama"
+    ],
+    "cons": [
+      "Fotografije u noćnom režimu su primetno mekše od vrhunskih flagship modela",
+      "Bez ultraširokougaone kamere, što ograničava svestranost",
+      "Prednja kamera nema autofokus za video pozive"
+    ],
+    "tags": ["value-camera", "fast-charging", "large-storage", "android", "mid-range"]
+  },
+  {
+    "id": "smartphone-003",
+    "name": "AirTech iVista 16 Pro",
+    "brand": "AirTech",
+    "category": "smartphones",
+    "price": 1199,
+    "imageUrl": "/images/products/smartphone-003.jpg",
+    "rating": 4.5,
+    "reviewCount": 1183,
+    "summary": "Premijum iOS iskustvo sa ProRAW kamerom, filmskim videom i nenadmašnom integracijom ekosistema.",
+    "description": "AirTech iVista 16 Pro kombinuje svestrani sistem trostrukih kamera od 48 MP sa ProRAW i ProRes video podrškom, pružajući fotografima i snimateljima neviđenu kreativnu kontrolu na telefonu. Čvrsta integracija sa AirTech laptopovima, tabletima i nosivim uređajima stvara besprekorni radni tok. To je najskuplja opcija, a iOS ekosistem može delovati ograničavajuće za neke korisnike.",
+    "specs": {
+      "mainCamera": "48 MP triple lens (wide + ultrawide + 5x telephoto)",
+      "frontCamera": "12 MP TrueDepth with autofocus",
+      "storage": 256,
+      "batteryCapacity": 4685,
+      "screenSize": 6.3,
+      "processor": "AirTech A19 Pro",
+      "ram": 8,
+      "waterRating": "IP68",
+      "os": "iOS 19"
+    },
+    "pros": [
+      "ProRAW i ProRes daju profesionalnu kontrolu nad fotografijama i videom",
+      "Najbolje snimanje videa u klasi sa filmskim režimom",
+      "Besprekorna integracija sa uređajima AirTech ekosistema",
+      "Vodeća u industriji podrška softveru od 6 godina"
+    ],
+    "cons": [
+      "Najskuplji pametni telefon po ceni od 1.199 $",
+      "Samo 256 GB skladištenja bez mogućnosti proširenja",
+      "Manji ekran od 6,3 inča nego kod većine konkurenata"
+    ],
+    "tags": ["ios", "pro-camera", "video-focused", "ecosystem", "premium"]
+  },
+  {
+    "id": "smartphone-004",
+    "name": "TechPro SnapShot Z",
+    "brand": "TechPro",
+    "category": "smartphones",
+    "price": 599,
+    "imageUrl": "/images/products/smartphone-004.jpg",
+    "rating": 4.1,
+    "reviewCount": 438,
+    "summary": "Iznenađujuće sposobna kamera i masivna baterija u pristupačnom, praktičnom paketu.",
+    "description": "TechPro SnapShot Z dokazuje da dobar telefon sa kamerom ne mora da bude skup. Njegov senzor od 64 MP sa optičkom stabilizacijom snima oštre, živopisne fotografije na dnevnom svetlu, a ogromna baterija od 6.000 mAh znači dvodnevno trajanje baterije za umerenije korisnike. Kompromis je veća težina, sporiji procesor i kamera koja se muči u zahtevnim uslovima osvetljenja.",
+    "specs": {
+      "mainCamera": "64 MP dual lens (wide + macro)",
+      "frontCamera": "8 MP fixed focus",
+      "storage": 128,
+      "batteryCapacity": 6000,
+      "screenSize": 6.6,
+      "processor": "Zenith 7 Gen 2",
+      "ram": 6,
+      "waterRating": "IP54",
+      "os": "Android 15"
+    },
+    "pros": [
+      "Masivna baterija od 6.000 mAh traje do dva dana",
+      "Veoma pristupačan po ceni od 599 $ sa sposobnom glavnom kamerom",
+      "Optička stabilizacija slike je retka u ovom cenovnom rangu",
+      "Priključak za slušalice i slot za microSD karticu su uključeni"
+    ],
+    "cons": [
+      "Kamera se značajno muči u slabom svetlu",
+      "Teži i deblji od konkurenata zbog velike baterije",
+      "Samo IP54 rejting — nije pogodan za potapanje"
+    ],
+    "tags": ["budget-camera", "long-battery", "value", "android", "expandable-storage"]
+  },
+  {
+    "id": "smartphone-005",
+    "name": "PixelVision NightOwl 5",
+    "brand": "PixelVision",
+    "category": "smartphones",
+    "price": 899,
+    "imageUrl": "/images/products/smartphone-005.jpg",
+    "rating": 4.4,
+    "reviewCount": 651,
+    "summary": "Namenski režim za noćnu fotografiju i veliki senzor pružaju izuzetne snimke u slabom svetlu.",
+    "description": "PixelVision NightOwl 5 ima predimenzionirani glavni senzor od 1 inča koji hvata dramatično više svetla od standardnih telefonskih kamera, što ga čini kraljem fotografije u slabom svetlu i zatvorenom prostoru. AI detekcija scene automatski optimizuje podešavanja za zahtevne uslove. Dnevne fotografije, iako dobre, nemaju punč i nauku o bojama nekih konkurenata, a veliki senzor dodaje debljinu.",
+    "specs": {
+      "mainCamera": "50 MP 1-inch sensor (wide + ultrawide)",
+      "frontCamera": "24 MP with autofocus",
+      "storage": 256,
+      "batteryCapacity": 5200,
+      "screenSize": 6.5,
+      "processor": "Zenith 9 Gen 2",
+      "ram": 12,
+      "waterRating": "IP68",
+      "os": "Android 16"
+    },
+    "pros": [
+      "Senzor od 1 inča snima zadivljujuće fotografije u slabom svetlu i noću",
+      "Odlična prednja kamera od 24 MP za selfije i video pozive",
+      "Velika baterija od 5.200 mAh za celodnevnu upotrebu",
+      "Premijum izrada sa Gorilla Glass Victus 3"
+    ],
+    "cons": [
+      "Nauka o bojama na dnevnom svetlu je manje živopisna od konkurenata",
+      "Telefon je deblji od proseka zbog velikog senzora",
+      "Bez telefoto sočiva, što ograničava mogućnosti zumiranja"
+    ],
+    "tags": ["night-photography", "large-sensor", "low-light", "android", "premium"]
+  },
+  {
+    "id": "smartphone-006",
+    "name": "SoundWave CallClear 10",
+    "brand": "SoundWave",
+    "category": "smartphones",
+    "price": 449,
+    "imageUrl": "/images/products/smartphone-006.jpg",
+    "rating": 3.8,
+    "reviewCount": 289,
+    "summary": "Najbolji kvalitet poziva i zvučnici u klasi sa pristojnom kamerom za budžetno svesne kupce.",
+    "description": "SoundWave CallClear 10 daje prioritet zvuku sa dva prednja zvučnika, naprednim mikrofonima za poništavanje šuma i HD Voice podrškom, što ga čini idealnim za ljude koji provode sate na pozivima. Kamera od 50 MP je kompetentna za deljenje na društvenim mrežama i ležernu fotografiju. Međutim, ekran i procesorska snaga su korak iza telefona u ovom cenovnom rangu.",
+    "specs": {
+      "mainCamera": "50 MP single lens (wide)",
+      "frontCamera": "8 MP fixed focus",
+      "storage": 128,
+      "batteryCapacity": 4500,
+      "screenSize": 6.4,
+      "processor": "Zenith 6 Gen 3",
+      "ram": 6,
+      "waterRating": "IP52",
+      "os": "Android 15"
+    },
+    "pros": [
+      "Izvanredan kvalitet poziva sa mikrofonima za poništavanje šuma",
+      "Dva prednja stereo zvučnika su glasna i čista",
+      "Najpristupačniji pametni telefon po ceni od 449 $",
+      "Lagan i udoban za držanje tokom dugih poziva"
+    ],
+    "cons": [
+      "Kamera je osnovna — jedno sočivo bez optičkog zuma",
+      "Ekran je LCD, ne AMOLED, sa nižom osvetljenošću",
+      "Samo 2 godine garantovanih softverskih ažuriranja"
+    ],
+    "tags": ["budget", "call-quality", "speakers", "android", "value"]
+  },
+  {
+    "id": "smartphone-007",
+    "name": "TechPro TrailGuard X1",
+    "brand": "TechPro",
+    "category": "smartphones",
+    "price": 799,
+    "imageUrl": "/images/products/smartphone-007.jpg",
+    "rating": 4.2,
+    "reviewCount": 394,
+    "summary": "Izdržljiv telefon vojnog standarda napravljen za planinare, terenske radnike i sve koji uživaju u prirodi.",
+    "description": "TechPro TrailGuard X1 je napravljen da preživi padove, prašinu, ekstremne temperature i potapanje koje bi uništilo običan telefon. Njegovo ojačano kućište ispunjava MIL-STD-810H standarde, a baterija od 6.500 mAh ga drži aktivnim danima na terenu. Kamera od 48 MP snima solidne fotografije pejzaža na otvorenom. Izdržljiv dizajn dodaje značajnu težinu i obimnost, a ekran nije tako živopisan kao kod potrošačkih flagship modela.",
+    "specs": {
+      "mainCamera": "48 MP dual lens (wide + ultrawide)",
+      "frontCamera": "16 MP fixed focus",
+      "storage": 256,
+      "batteryCapacity": 6500,
+      "screenSize": 6.5,
+      "processor": "Zenith 8 Gen 2",
+      "ram": 8,
+      "waterRating": "IP69K",
+      "os": "Android 16"
+    },
+    "pros": [
+      "MIL-STD-810H rejting preživljava padove sa 1,5 m na beton",
+      "Masivna baterija od 6.500 mAh traje do tri dana umerenije upotrebe",
+      "IP69K vodootpornost podnosi vodene mlazeve pod visokim pritiskom",
+      "Ugrađeni kompas, barometar i oflajn GPS za navigaciju"
+    ],
+    "cons": [
+      "Najteži telefon sa 285 g zbog ojačanog kućišta",
+      "LCD ekran nema živopisnost AMOLED panela",
+      "Sporiji procesor od telefona slične cene iz potrošačkog segmenta"
+    ],
+    "tags": ["rugged", "outdoor", "long-battery", "mil-spec", "android", "durable"]
+  },
+  {
+    "id": "smartphone-008",
+    "name": "NovaByte ProShot 9",
+    "brand": "NovaByte",
+    "category": "smartphones",
+    "price": 949,
+    "imageUrl": "/images/products/smartphone-008.jpg",
+    "rating": 4.5,
+    "reviewCount": 527,
+    "summary": "Telefon za fotografiju na prvom mestu sa ručnim kontrolama, RAW snimanjem i Leitz-kalibrisanim sistemom sočiva.",
+    "description": "NovaByte ProShot 9 je razvijen u saradnji sa Leitz optikom i nudi puni ručni režim sa kontrolom brzine zatvarača, ISO vrednosti i balansa belog koji se takmiči sa mirrorless fotoaparatima. Njegov glavni senzor od 50 MP sa promenljivim otvorom blende se prilagođava različitom osvetljenju u hodu, a 10x hibridni zum približava udaljene subjekte bez gubitka jasnoće. Video funkcije su osnovne u poređenju sa foto mogućnostima, a ručne kontrole imaju strmu krivu učenja za ležerne korisnike.",
+    "specs": {
+      "mainCamera": "50 MP triple lens (wide f/1.4-4.0 + ultrawide + 10x hybrid zoom)",
+      "frontCamera": "20 MP with autofocus",
+      "storage": 256,
+      "batteryCapacity": 4800,
+      "screenSize": 6.6,
+      "processor": "Zenith 9 Gen 2",
+      "ram": 12,
+      "waterRating": "IP68",
+      "os": "Android 16"
+    },
+    "pros": [
+      "Sočivo sa promenljivim otvorom blende se prilagođava bilo kakvim uslovima osvetljenja",
+      "Pune ručne foto kontrole rivalizuju sa namenskim fotoaparatima",
+      "10x hibridni zum sa minimalnim gubitkom kvaliteta",
+      "Leitz-kalibrisana nauka o bojama proizvodi prirodne, filmske tonove"
+    ],
+    "cons": [
+      "Video snimanje doseže maksimum od 4K 30 fps — bez 8K ili 4K 60 fps",
+      "Ručni režim ima strmu krivu učenja za ležerne fotografe",
+      "Trajanje baterije je prosečno pri oko jednog dana intenzivnog fotografisanja"
+    ],
+    "tags": ["photography", "manual-controls", "variable-aperture", "android", "premium"]
+  },
+  {
+    "id": "smartphone-009",
+    "name": "AirTech EssentialOne 5",
+    "brand": "AirTech",
+    "category": "smartphones",
+    "price": 649,
+    "imageUrl": "/images/products/smartphone-009.jpg",
+    "rating": 4.0,
+    "reviewCount": 721,
+    "summary": "Pouzdan telefon srednjeg ranga sa živopisnim AMOLED ekranom i čistim softverom po pristupačnoj ceni.",
+    "description": "AirTech EssentialOne 5 pruža više nego što se očekuje za svoju cenu sa svetlim 6,6-inčnim AMOLED ekranom, osvežavanjem od 90 Hz i 5 godina garantovanih softverskih ažuriranja, pružajući uglađen svakodnevni doživljaj po pristupačnoj ceni. Kamera od 64 MP dobro obrađuje dnevnu svetlost i portretnu fotografiju. Kompromis je procesor srednjeg ranga koji zaostaje u zahtevnim igrama, prosečan kvalitet kamere u slabom svetlu i sporije punjenje od 18W.",
+    "specs": {
+      "mainCamera": "64 MP dual lens (wide + depth)",
+      "frontCamera": "12 MP fixed focus",
+      "storage": 128,
+      "batteryCapacity": 5000,
+      "screenSize": 6.6,
+      "processor": "Zenith 7 Gen 3",
+      "ram": 6,
+      "waterRating": "IP67",
+      "os": "Android 16"
+    },
+    "pros": [
+      "Živopisan AMOLED ekran sa osvežavanjem od 90 Hz po budžetnoj ceni",
+      "5 godina garantovanih ažuriranja OS-a i bezbednosnih zakrpa",
+      "Baterija od 5.000 mAh udobno traje ceo dan",
+      "Čist softverski doživljaj bez nepotrebnih aplikacija"
+    ],
+    "cons": [
+      "Punjenje od 18W je primetno sporije od konkurenata sa brzim punjenjem",
+      "Performanse kamere u slabom svetlu zaostaju za rivalima srednjeg ranga",
+      "Procesor srednjeg ranga se zastajkuje u grafički zahtevnim igrama"
+    ],
+    "tags": ["budget-friendly", "amoled", "long-updates", "android", "value", "mid-range"]
+  },
+  {
+    "id": "smartphone-010",
+    "name": "NovaByte FoldEdge Z",
+    "brand": "NovaByte",
+    "category": "smartphones",
+    "price": 1049,
+    "imageUrl": "/images/products/smartphone-010.jpg",
+    "rating": 4.2,
+    "reviewCount": 318,
+    "summary": "Preklopni telefon koji se otvara u mini tablet, pružajući vam veliki ekran koji staje u džep.",
+    "description": "NovaByte FoldEdge Z se rasklopljava iz telefona standardne veličine u ekran nalik tabletu od 7,6 inča, nudeći pravu višezadatkovnost sa podeljenim ekranom i impresivno medijsko iskustvo kakvo nijedan klasičan telefon ne može da pruži. Mehanizam šarke je testiran na 200.000 preklapanja, a spoljašnji ekran od 4,0 inča obrađuje brze zadatke bez otvaranja telefona. Preklopni dizajn uvodi vidljivu centralnu brazdu, dodaje debljinu kada je sklopljen, a sistem kamere je korak iza telefona u ovom cenovnom rangu.",
+    "specs": {
+      "mainCamera": "50 MP dual lens (wide + ultrawide)",
+      "frontCamera": "10 MP fixed focus",
+      "storage": 256,
+      "batteryCapacity": 4400,
+      "screenSize": 7.6,
+      "processor": "Zenith 9 Gen 2",
+      "ram": 12,
+      "waterRating": "IPX8",
+      "os": "Android 16"
+    },
+    "pros": [
+      "Unutrašnji ekran od 7,6 inča se rasklopljava u pravi radni prostor za višezadatkovnost",
+      "Spoljašnji ekran od 4,0 inča je upotrebljiv bez otvaranja telefona",
+      "Šarka testirana na 200.000 preklapanja za dugotrajnost",
+      "Flagship procesor obrađuje zahtevne aplikacije i rad sa podeljenim ekranom"
+    ],
+    "cons": [
+      "Vidljiva centralna brazda je primetna pri gledanju sadržaja pod uglom",
+      "Debljina od 15 mm kada je sklopljen — mnogo kabastiji od klasičnih telefona",
+      "Sistem kamere je srednjeg kvaliteta uprkos flagship ceni"
+    ],
+    "tags": ["foldable", "large-screen", "multitasking", "android", "innovative"]
+  },
+  {
+    "id": "smartphone-011",
+    "name": "AirTech iVista Mini 16",
+    "brand": "AirTech",
+    "category": "smartphones",
+    "price": 749,
+    "imageUrl": "/images/products/smartphone-011.jpg",
+    "rating": 4.3,
+    "reviewCount": 584,
+    "summary": "Kompaktni flagship koji pakuje performanse pune veličine u džepu prilagođeno telo od 5,8 inča.",
+    "description": "AirTech iVista Mini 16 dokazuje da mali telefon ne mora da znači velike kompromise. Pokretan istim A19 čipom kao i njegov veći brat, pruža flagship brzinu, sposobnu kameru od 48 MP i čvrstu integraciju ekosistema u formatu od 5,8 inča koji udobno staje u svaku ruku ili džep. Manja baterija i ekran su neizbežni kompromisi kompaktnog dizajna, a jedna zadnja kamera nema svestranost sistema sa više sočiva.",
+    "specs": {
+      "mainCamera": "48 MP single lens (wide with OIS)",
+      "frontCamera": "12 MP TrueDepth with autofocus",
+      "storage": 128,
+      "batteryCapacity": 3600,
+      "screenSize": 5.8,
+      "processor": "AirTech A19",
+      "ram": 6,
+      "waterRating": "IP68",
+      "os": "iOS 19"
+    },
+    "pros": [
+      "Kompaktna veličina od 5,8 inča je pogodna za korišćenje jednom rukom",
+      "Flagship A19 procesor odgovara većim i skupljim telefonima",
+      "Lagan sa 155 g — jedva se primeti u džepu",
+      "Puna integracija iOS ekosistema i 6 godina ažuriranja"
+    ],
+    "cons": [
+      "Baterija od 3.600 mAh jedva traje ceo dan intenzivne upotrebe",
+      "Jedna zadnja kamera nema svestranost ultraširokog i telefoto sočiva",
+      "Mali ekran je skučen za gledanje videa i igranje igara"
+    ],
+    "tags": ["compact", "ios", "flagship", "one-handed", "lightweight"]
+  },
+  {
+    "id": "smartphone-012",
+    "name": "PixelVision VlogStar 7",
+    "brand": "PixelVision",
+    "category": "smartphones",
+    "price": 899,
+    "imageUrl": "/images/products/smartphone-012.jpg",
+    "rating": 4.3,
+    "reviewCount": 412,
+    "summary": "Telefon za kreatore sadržaja sa 4K 120 fps videom, prednjim stereo mikrofonima i stabilizatorom nalik gimbalu.",
+    "description": "PixelVision VlogStar 7 je dizajniran od temelja za vlogere i kreatore sadržaja na društvenim mrežama koji pretežno snimaju telefonom. Zadnja kamera od 4K 120 fps i prednja kamera od 4K 60 fps koriste napredni elektronski gimbal stabilizator koji održava snimke glatkim tokom hodanja i trčanja. Dva prednja stereo mikrofona snimaju čist, uravnotežen zvuk bez spoljašnjeg mikrofona. Fotografija je kompetentna ali ne vodeća u klasi, a softver orijentisan na video troši bateriju brže od proseka.",
+    "specs": {
+      "mainCamera": "50 MP dual lens (wide with gimbal OIS + ultrawide)",
+      "frontCamera": "32 MP with autofocus and 4K 60 fps",
+      "storage": 256,
+      "batteryCapacity": 4500,
+      "screenSize": 6.5,
+      "processor": "Zenith 9 Gen 2",
+      "ram": 12,
+      "waterRating": "IP67",
+      "os": "Android 16"
+    },
+    "pros": [
+      "4K 120 fps zadnji video sa stabilizacijom na nivou gimbala",
+      "Prednja kamera snima 4K 60 fps za visokokvalitetno vlogovanje",
+      "Ugrađeni stereo mikrofoni smanjuju potrebu za spoljašnjom audio opremom",
+      "Namenski video režim sa filterima u realnom vremenu i LUT podrškom"
+    ],
+    "cons": [
+      "Kvalitet fotografija zaostaje za namenskim foto telefonima u ovom cenovnom rangu",
+      "Intenzivno video snimanje troši bateriju od 4.500 mAh za manje od 4 sata",
+      "256 GB skladištenja se brzo popuni sa 4K 120 fps snimcima"
+    ],
+    "tags": ["vlogging", "video-focused", "content-creator", "stabilization", "android"]
+  },
+  {
+    "id": "smartphone-013",
+    "name": "TechPro EnduroMax 6",
+    "brand": "TechPro",
+    "category": "smartphones",
+    "price": 679,
+    "imageUrl": "/images/products/smartphone-013.jpg",
+    "rating": 4.1,
+    "reviewCount": 493,
+    "summary": "Telefon sa maratonskim trajanjem baterije napravljen za intenzivne korisnike koji mrze da posežu za punjačem.",
+    "description": "TechPro EnduroMax 6 pakuje masivnu bateriju od 7.000 mAh u telefon koji udobno traje dva do tri dana sa jednim punjenjem za većinu korisnika. Energetski efikasan Zenith 7 procesor i optimizovani Android izvlače svaku poslednju minutu iz svakog ciklusa. Kamera od 50 MP obrađuje svakodnevnu fotografiju, a veliki LCD ekran od 6,7 inča je blag za oči pri dužem čitanju. Ogromna baterija čini telefon primetno teškim i debelim, a LCD panel ne može da se meri sa živopisnošću AMOLED ekrana.",
+    "specs": {
+      "mainCamera": "50 MP dual lens (wide + macro)",
+      "frontCamera": "8 MP fixed focus",
+      "storage": 128,
+      "batteryCapacity": 7000,
+      "screenSize": 6.7,
+      "processor": "Zenith 7 Gen 3",
+      "ram": 6,
+      "waterRating": "IP54",
+      "os": "Android 16"
+    },
+    "pros": [
+      "Baterija od 7.000 mAh pruža dva do tri dana upotrebe po punjenju",
+      "Reverzibilno bežično punjenje od 18W može dopuniti druge uređaje u nuždi",
+      "Veliki ekran od 6,7 inča je udoban za čitanje i medije",
+      "Pristupačna cena za kapacitet baterije i ponuđeni set funkcija"
+    ],
+    "cons": [
+      "Teži 228 g — primetno teži od većine telefona",
+      "LCD ekran nema kontrast i bogatstvo boja AMOLED-a",
+      "Procesor srednjeg ranga se muči sa grafički zahtevnim igrama"
+    ],
+    "tags": ["long-battery", "endurance", "value", "android", "large-screen"]
+  },
+  {
+    "id": "smartphone-014",
+    "name": "NovaByte ArenaX 5",
+    "brand": "NovaByte",
+    "category": "smartphones",
+    "price": 849,
+    "imageUrl": "/images/products/smartphone-014.jpg",
+    "rating": 4.2,
+    "reviewCount": 371,
+    "summary": "Gejming telefon sa bočnim trigerima, sistemom hlađenja sa isparavanjem i AMOLED ekranom od 165 Hz.",
+    "description": "NovaByte ArenaX 5 je inženjerisan za mobilne gejmere koji žele svaku kompetitivnu prednost. AMOLED ekran od 165 Hz pruža ultraglake vizuale, dok ugrađeni ultrasonični bočni trigeri pružaju kontrole nalik konzolskim bez dodatnih priključaka. Veliki sistem hlađenja sa isparavanjem održava vrhunske performanse tokom dugih gejming sesija. Gejming dizajn je kabast i polarizujućeg izgleda, a sistem kamere je zapostavljen u poređenju sa telefonima slične cene.",
+    "specs": {
+      "mainCamera": "50 MP single lens (wide)",
+      "frontCamera": "16 MP fixed focus",
+      "storage": 256,
+      "batteryCapacity": 5500,
+      "screenSize": 6.8,
+      "processor": "Zenith 9 Gen 3",
+      "ram": 16,
+      "waterRating": "IP54",
+      "os": "Android 16"
+    },
+    "pros": [
+      "AMOLED ekran od 165 Hz pruža najglatkije mobilne gejming vizuale",
+      "Ugrađeni ultrasonični bočni trigeri za kompetitivnu prednost",
+      "Sistem hlađenja sa isparavanjem održava vrhunske CPU/GPU performanse",
+      "16 GB RAM-a drži intenzivne igre bez zastajkivanja"
+    ],
+    "cons": [
+      "Kamera sa jednim sočivom od 50 MP je osnovna za ovu cenu",
+      "Agresivna gejming estetika deluje neprikladno u profesionalnom okruženju",
+      "Teži 240 g zbog sistema hlađenja i velike baterije"
+    ],
+    "tags": ["gaming", "high-refresh", "triggers", "performance", "android"]
+  },
+  {
+    "id": "smartphone-015",
+    "name": "SoundWave EasyTalk S3",
+    "brand": "SoundWave",
+    "category": "smartphones",
+    "price": 549,
+    "imageUrl": "/images/products/smartphone-015.jpg",
+    "rating": 3.9,
+    "reviewCount": 267,
+    "summary": "Pametni telefon prilagođen starijim osobama sa pojednostavljenim interfejsom, krupnim tekstom, SOS dugmetom i kompatibilnošću sa slušnim aparatima.",
+    "description": "SoundWave EasyTalk S3 je dizajniran za starije osobe i sve koji preferiraju jednostavno telefonsko iskustvo bez kompleksnosti tipičnog pametnog telefona. Prilagođeni pokretač prikazuje velike, jasno označene ikone i uvećan tekst, dok namensko SOS dugme sa strane može pozvati hitne kontakte jednim dugim pritiskom. Zvučnici kompatibilni sa slušnim aparatima i pojačana slušalica obezbeđuju jasne pozive, a baterija od 5.000 mAh otklanja brige oko čestog punjenja. Pojednostavljeni interfejs ograničava fleksibilnost aplikacija, a procesor je skroman.",
+    "specs": {
+      "mainCamera": "30 MP single lens (wide)",
+      "frontCamera": "8 MP fixed focus",
+      "storage": 64,
+      "batteryCapacity": 5000,
+      "screenSize": 6.5,
+      "processor": "Zenith 6 Gen 2",
+      "ram": 4,
+      "waterRating": "IP54",
+      "os": "Android 15"
+    },
+    "pros": [
+      "Pojednostavljeni pokretač sa velikim ikonama i uvećanim tekstom je lak za navigaciju",
+      "Namensko SOS dugme poziva hitne kontakte jednim dugim pritiskom",
+      "Zvučnik kompatibilan sa slušnim aparatima i pojačana slušalica za jasne pozive",
+      "Baterija od 5.000 mAh pruža višednevno trajanje u stanju pripravnosti za laganije korisnike"
+    ],
+    "cons": [
+      "Pojednostavljeni interfejs ograničava pristup nekim naprednim aplikacijama i funkcijama",
+      "4 GB RAM-a i procesor početnog nivoa deluju tromo sa mnogo otvorenih aplikacija",
+      "Kamera od 30 MP proizvodi prihvatljive ali neupečatljive fotografije"
+    ],
+    "tags": ["senior-friendly", "accessibility", "simple-interface", "sos", "android", "budget"]
+  },
+  {
+    "id": "headphones-001",
+    "name": "SoundWave NoiseShield Pro",
+    "brand": "SoundWave",
+    "category": "headphones",
+    "price": 379,
+    "imageUrl": "/images/products/headphones-001.jpg",
+    "rating": 4.7,
+    "reviewCount": 934,
+    "summary": "Vodeća aktivna redukcija šuma u industriji sa zvukom audiofilskog kvaliteta za potpunu imerziju.",
+    "description": "SoundWave NoiseShield Pro postavlja standard za redukciju šuma, blokirajući motore aviona, tutnjavu metroa i buku kancelarije sa izuzetnom efikasnošću. Prilagođeni drajveri od 40 mm pružaju bogat, detaljan zvuk u svim žanrovima. Kabastiji su i teži od mnogih putnih slušalica, a premijum cena je teško opravdiva ako ANC nije vaš glavni prioritet.",
+    "specs": {
+      "driverSize": "40 mm",
+      "noiseCancellation": "active",
+      "batteryLife": 30,
+      "connectivity": "Bluetooth 5.3, 3.5 mm jack",
+      "weight": 280,
+      "foldable": "Yes",
+      "soundProfile": "balanced",
+      "micQuality": "excellent",
+      "formFactor": "over-ear"
+    },
+    "pros": [
+      "Najbolja aktivna redukcija šuma u klasi",
+      "Trajanje baterije od 30 sati sa uključenim ANC-om",
+      "Uravnotežen, detaljan zvuk sa prilagođenim drajverima od 40 mm",
+      "Odličan mikrofon sa AI redukcijom šuma za pozive"
+    ],
+    "cons": [
+      "Najskuplja opcija slušalica po ceni od 379 $",
+      "Teže sa 280 g — primetno na dužim putovanjima",
+      "Over-ear jastučići se greju po toplom vremenu"
+    ],
+    "tags": ["premium-anc", "over-ear", "audiophile", "bluetooth", "travel"]
+  },
+  {
+    "id": "headphones-002",
+    "name": "AirTech CommuterBuds X",
+    "brand": "AirTech",
+    "category": "headphones",
+    "price": 179,
+    "imageUrl": "/images/products/headphones-002.jpg",
+    "rating": 4.3,
+    "reviewCount": 1156,
+    "summary": "Kompaktne bežične bubice sa solidnim ANC-om i futrolom za punjenje koja staje u džep.",
+    "description": "AirTech CommuterBuds X pakuju aktivnu redukciju šuma i režim transparentnosti u sićušne bubice koje nestaju u vašim ušima. Kompaktna futrola se puni preko USB-C ili bežično i pruža ukupno 24 sata slušanja. Kvalitet zvuka je impresivan za tu veličinu, mada bas i prostornost zvuka ne mogu da se mere sa over-ear slušalicama pune veličine.",
+    "specs": {
+      "driverSize": "11 mm",
+      "noiseCancellation": "active",
+      "batteryLife": 7,
+      "connectivity": "Bluetooth 5.3",
+      "weight": 5,
+      "foldable": "No",
+      "soundProfile": "balanced",
+      "micQuality": "good",
+      "formFactor": "in-ear"
+    },
+    "pros": [
+      "Izuzetno kompaktne i lagane sa 5 g po bubici",
+      "Aktivna redukcija šuma je efikasna za tu veličinu",
+      "Futrola sa bežičnim punjenjem pruža ukupno 24 sata baterije",
+      "IPX4 otpornost na znoj i prskanje"
+    ],
+    "cons": [
+      "Baterija od 7 sati po punjenju je kraća od over-ear opcija",
+      "Bas je ograničen veličinom malih drajvera",
+      "Bez mogućnosti žičane 3,5 mm konekcije kao rezerve"
+    ],
+    "tags": ["true-wireless", "anc", "in-ear", "compact", "commute"]
+  },
+  {
+    "id": "headphones-003",
+    "name": "NovaByte BassRider 600",
+    "brand": "NovaByte",
+    "category": "headphones",
+    "price": 149,
+    "imageUrl": "/images/products/headphones-003.jpg",
+    "rating": 4.1,
+    "reviewCount": 687,
+    "summary": "Gromoglasni bas i živopisan zvuk za ljubitelje muzike koji traže energiju u svakoj pesmi.",
+    "description": "NovaByte BassRider 600 pruža dubok, udarajući bas kroz predimenzionisane drajvere od 50 mm koji hip-hop, EDM i pop muziku oživljavaju. On-ear dizajn ih čini lakšim od over-ear konkurenata, a i dalje pruža dobru pasivnu izolaciju od buke. Audiofili mogu smatrati da bas-naglašeno podešavanje nadjačava srednje i visoke tonove, a on-ear prileganje može izazvati umor pri dužem slušanju.",
+    "specs": {
+      "driverSize": "50 mm",
+      "noiseCancellation": "passive",
+      "batteryLife": 45,
+      "connectivity": "Bluetooth 5.2, 3.5 mm jack",
+      "weight": 210,
+      "foldable": "Yes",
+      "soundProfile": "bass-heavy",
+      "micQuality": "basic",
+      "formFactor": "on-ear"
+    },
+    "pros": [
+      "Moćan, dubok bas iz velikih drajvera od 50 mm",
+      "Impresivno trajanje baterije od 45 sati",
+      "Sklopive i lakše od over-ear sa 210 g",
+      "Veoma pristupačne po ceni od 149 $ za taj kvalitet zvuka"
+    ],
+    "cons": [
+      "Bas-naglašeno podešavanje zamućuje vokale i instrumente",
+      "On-ear pritisak može postati neugodan nakon 2+ sata",
+      "Kvalitet mikrofona je osnovni — nije idealan za pozive"
+    ],
+    "tags": ["bass-heavy", "on-ear", "long-battery", "budget-friendly", "music"]
+  },
+  {
+    "id": "headphones-004",
+    "name": "TechPro StudioFlat S1",
+    "brand": "TechPro",
+    "category": "headphones",
+    "price": 249,
+    "imageUrl": "/images/products/headphones-004.jpg",
+    "rating": 4.2,
+    "reviewCount": 342,
+    "summary": "Studijski monitorski ravni odziv otkriva svaki detalj u vašoj muzici onako kako je umetnik nameravao.",
+    "description": "TechPro StudioFlat S1 je podešen na referentno ravan frekvencijski odziv, pružajući tačan, neobojen zvuk koji otkriva detalje koje nikada niste primetili u vašim omiljenim pesmama. Muzičari, podkasteri i audio profesionalci cene iskrenost ovih slušalica. Ravni profil može zvučati tanko ili dosadno ležernim slušaocima naviklim na pojačan bas, a dizajn otvorenog tipa propušta zvuk.",
+    "specs": {
+      "driverSize": "45 mm",
+      "noiseCancellation": "none",
+      "batteryLife": 25,
+      "connectivity": "Bluetooth 5.3, 3.5 mm jack",
+      "weight": 260,
+      "foldable": "No",
+      "soundProfile": "flat",
+      "micQuality": "good",
+      "formFactor": "over-ear"
+    },
+    "pros": [
+      "Referentno ravno podešavanje za tačnu audio reprodukciju",
+      "Udobni velur jastučići za dugo nošenje",
+      "Visokokvalitetni berilijumski drajveri od 45 mm otkrivaju mikro-detalje",
+      "Žičani režim sa priloženim premium kablom za bezgubitan zvuk"
+    ],
+    "cons": [
+      "Bez redukcije šuma — loše za bučna putovanja",
+      "Nisu sklopive i kabaste su za nošenje",
+      "Ravni zvučni profil ne oduševljava ležerne slušaoce"
+    ],
+    "tags": ["studio-monitor", "flat-response", "over-ear", "audiophile", "wired-option"]
+  },
+  {
+    "id": "headphones-005",
+    "name": "PixelVision QuietRide 3",
+    "brand": "PixelVision",
+    "category": "headphones",
+    "price": 299,
+    "imageUrl": "/images/products/headphones-005.jpg",
+    "rating": 4.5,
+    "reviewCount": 814,
+    "summary": "Premijum ANC bubice sa multipoint konekcijom i režimom transparentnosti dizajnirane za svakodnevne putnike.",
+    "description": "PixelVision QuietRide 3 kombinuju snažnu aktivnu redukciju šuma sa multipoint Bluetooth konekcijom, omogućavajući vam besprekoran prelaz između telefona i laptopa tokom putovanja. Režim transparentnosti koristi spoljašnje mikrofone da prirodno propusti zvukove okoline kada je potrebno. Trajanje baterije po punjenju je umjereno, a premijum in-ear prileganje možda ne odgovara svim oblicima ušiju.",
+    "specs": {
+      "driverSize": "12 mm",
+      "noiseCancellation": "active",
+      "batteryLife": 8,
+      "connectivity": "Bluetooth 5.3, multipoint",
+      "weight": 6,
+      "foldable": "No",
+      "soundProfile": "balanced",
+      "micQuality": "excellent",
+      "formFactor": "in-ear"
+    },
+    "pros": [
+      "Multipoint konekcija besprekorno prelazi između uređaja",
+      "Snažan ANC efikasno blokira buku tokom putovanja",
+      "Odličan kvalitet poziva sa nizom od 6 mikrofona",
+      "Udobno prileganje sa više veličina silikonskih i pena nastavaka"
+    ],
+    "cons": [
+      "Baterija od 8 sati je solidna ali ne vodeća u klasi",
+      "In-ear prileganje ne odgovara svim oblicima ušnog kanala",
+      "Skuplje od konkurentskih bubica sa sličnim funkcijama"
+    ],
+    "tags": ["anc-earbuds", "multipoint", "commute", "in-ear", "premium"]
+  },
+  {
+    "id": "headphones-006",
+    "name": "AirTech BudgetBand 200",
+    "brand": "AirTech",
+    "category": "headphones",
+    "price": 89,
+    "imageUrl": "/images/products/headphones-006.jpg",
+    "rating": 3.8,
+    "reviewCount": 89,
+    "summary": "Jednostavne on-ear slušalice koje pružaju pouzdan zvuk i udobnost po nenadmašnoj ceni.",
+    "description": "AirTech BudgetBand 200 dokazuje da ne morate da potrošite bogatstvo za prijatan doživljaj slušanja na svakodnevnim putovanjima. Lagani on-ear dizajn se sklapa ravno za lako odlaganje, a baterija od 35 sati znači punjenje jednom nedeljno. Kvalitet zvuka je topao i prijatan za ležerno slušanje, mada mu nedostaje rafiniranost i funkcije skupljih alternativa.",
+    "specs": {
+      "driverSize": "32 mm",
+      "noiseCancellation": "passive",
+      "batteryLife": 35,
+      "connectivity": "Bluetooth 5.0, 3.5 mm jack",
+      "weight": 165,
+      "foldable": "Yes",
+      "soundProfile": "bass-heavy",
+      "micQuality": "basic",
+      "formFactor": "on-ear"
+    },
+    "pros": [
+      "Neverovatno pristupačne po ceni od samo 89 $",
+      "Baterija od 35 sati smanjuje brige oko punjenja",
+      "Najlakša opcija sa 165 g — veoma udobne za nošenje",
+      "Sklapaju se ravno za lako odlaganje u džep ili torbu"
+    ],
+    "cons": [
+      "Bez aktivne redukcije šuma",
+      "Bluetooth 5.0 nema podršku za najnovije kodeke",
+      "Osnovni mikrofon hvata pozadinsku buku tokom poziva"
+    ],
+    "tags": ["budget", "on-ear", "lightweight", "foldable", "long-battery", "value"]
+  },
+  {
+    "id": "headphones-007",
+    "name": "TechPro FitPulse Sport",
+    "brand": "TechPro",
+    "category": "headphones",
+    "price": 179,
+    "imageUrl": "/images/products/headphones-007.jpg",
+    "rating": 4.2,
+    "reviewCount": 463,
+    "summary": "Sportske bubice otporne na znoj sa sigurnim kukicama za uši i motivišućim basom za intenzivne treninge.",
+    "description": "TechPro FitPulse Sport su inženjerirane za trkače, posetioce teretane i sportiste na otvorenom kojima trebaju bubice koje ostaju na mestu bez obzira na intenzitet treninga. Podesive kukice za uši i tri veličine krilnih nastavaka obezbeđuju siguran prileganje tokom sprinta i burpija, a IP67 rejting znači da preživljavaju znoj, kišu i ispiranje pod slavinom. Sportski podešen bas održava energiju na visokom nivou, mada audiofili će primetiti da zvučni profil nema detalja u srednjim i visokim tonovima.",
+    "specs": {
+      "driverSize": "10 mm",
+      "noiseCancellation": "passive",
+      "batteryLife": 9,
+      "connectivity": "Bluetooth 5.3",
+      "weight": 8,
+      "foldable": "No",
+      "soundProfile": "bass-heavy",
+      "micQuality": "good",
+      "formFactor": "in-ear"
+    },
+    "pros": [
+      "IP67 rejting preživljava intenzivan znoj, kišu i ispiranje",
+      "Sigurne kukice za uši ostaju na mestu tokom intenzivnog vežbanja",
+      "Baterija od 9 sati pokriva čak i ultra-maratonske treninge",
+      "Brzo punjenje daje 1 sat reprodukcije od 5-minutnog punjenja"
+    ],
+    "cons": [
+      "Bas-naglašeno podešavanje žrtvuje srednje i visoke tonove",
+      "Kukice za uši dodaju obimnost koja može biti neugodna pri ležanju",
+      "Bez aktivne redukcije šuma za okruženja teretane"
+    ],
+    "tags": ["sport", "sweat-proof", "secure-fit", "in-ear", "workout", "bluetooth"]
+  },
+  {
+    "id": "headphones-008",
+    "name": "SoundWave Reference One",
+    "brand": "SoundWave",
+    "category": "headphones",
+    "price": 379,
+    "imageUrl": "/images/products/headphones-008.jpg",
+    "rating": 4.6,
+    "reviewCount": 276,
+    "summary": "Audiofilske slušalice otvorenog tipa sa planarnim magnetskim drajverima za nenadmašnu jasnoću i prostornost zvuka.",
+    "description": "SoundWave Reference One koriste planarne magnetske drajvere za pružanje široke, prozračne prostornosti zvuka i munjevitog tranzijentnog odziva koji dinamički drajveri jednostavno ne mogu da postignu. Svaki instrument zauzima svoj prostor u miksu, što ih čini otkrivenjem za džez, klasiku i akustičnu muziku. Dizajn otvorenog tipa znači nultu izolaciju od buke, a žičano-orijentisana filozofija ograničava bežičnu pogodnost za slušanje u pokretu.",
+    "specs": {
+      "driverSize": "56 mm planar magnetic",
+      "noiseCancellation": "none",
+      "batteryLife": 20,
+      "connectivity": "Bluetooth 5.3 (LDAC), 3.5 mm jack, 4.4 mm balanced",
+      "weight": 320,
+      "foldable": "No",
+      "soundProfile": "balanced",
+      "micQuality": "good",
+      "formFactor": "over-ear"
+    },
+    "pros": [
+      "Planarni magnetski drajveri pružaju izuzetnu jasnoću i brzinu",
+      "Široka, imerzivna prostornost zvuka idealna za kritičko slušanje",
+      "Podrška za LDAC, 3,5 mm i 4,4 mm balansirane konekcije",
+      "Premijum izrada od kože i aluminijuma deluje luksuzno"
+    ],
+    "cons": [
+      "Dizajn otvorenog tipa propušta sav zvuk — neupotrebljive u deljenim prostorima",
+      "Najteža opcija sa 320 g izaziva umor vrata tokom dugih sesija",
+      "Nisu prenosive — kabast i nesklopiv dizajn"
+    ],
+    "tags": ["audiophile", "planar-magnetic", "open-back", "over-ear", "hi-res", "premium"]
+  },
+  {
+    "id": "headphones-009",
+    "name": "NovaByte UrbanGo 350",
+    "brand": "NovaByte",
+    "category": "headphones",
+    "price": 159,
+    "imageUrl": "/images/products/headphones-009.jpg",
+    "rating": 4.0,
+    "reviewCount": 538,
+    "summary": "Lagane on-ear slušalice sa efikasnim ANC-om i sklopivim dizajnom za svakodnevne putnike sa budžetom.",
+    "description": "NovaByte UrbanGo 350 donose aktivnu redukciju šuma po pristupačnoj ceni, čineći bučne autobuse i vozove podnošljivim bez prevelikog troška. Sklopivi on-ear dizajn se lako ubacuje u torbu, a baterija od 28 sati pokriva čitavu nedelju putovanja pre nego što je potrebno punjenje. ANC je efikasan za stabilne niskofrekventne šumove ali se muči sa glasovima, a on-ear prileganje je manje udobno od over-ear alternativa za duže nošenje.",
+    "specs": {
+      "driverSize": "35 mm",
+      "noiseCancellation": "active",
+      "batteryLife": 28,
+      "connectivity": "Bluetooth 5.2, 3.5 mm jack",
+      "weight": 195,
+      "foldable": "Yes",
+      "soundProfile": "balanced",
+      "micQuality": "basic",
+      "formFactor": "on-ear"
+    },
+    "pros": [
+      "Aktivna redukcija šuma po pristupačnoj ceni",
+      "Baterija od 28 sati traje čitavu nedelju putovanja",
+      "Sklopivi dizajn se lako uklapa u ranac ili torbicu",
+      "Lagane sa 195 g za udobno korišćenje u pokretu"
+    ],
+    "cons": [
+      "ANC se muči da blokira glasove i nepravilne zvukove",
+      "On-ear pritisak postaje neugodan nakon 2+ sata",
+      "Osnovni kvalitet mikrofona čini da pozivi zvuče prigušeno"
+    ],
+    "tags": ["budget-anc", "on-ear", "foldable", "commute", "lightweight", "value"]
+  },
+  {
+    "id": "headphones-010",
+    "name": "TechPro OpenRun BC",
+    "brand": "TechPro",
+    "category": "headphones",
+    "price": 159,
+    "imageUrl": "/images/products/headphones-010.jpg",
+    "rating": 4.1,
+    "reviewCount": 372,
+    "summary": "Slušalice sa koštanom provodljivošću koje prenose zvuk kroz jagodične kosti, ostavljajući vaše uši potpuno otvorenim.",
+    "description": "TechPro OpenRun BC koriste tehnologiju koštane provodljivosti za prenošenje zvuka kroz vibracije na jagodičnim kostima, ostavljajući vaše ušne kanale potpuno otvorenim za saobraćaj, razgovore i okolinu. To ih čini najbezbednijim izborom za trkače na otvorenom, bicikliste i sve kojima treba puna svest o okruženju. Obuhvatna titanska traka je lagana i sigurno stoji tokom intenzivnog kretanja. Kompromis je primetan nedostatak dubine basa i limeni kvalitet pri višim jačinama zvuka u poređenju sa tradicionalnim slušalicama, a ljudi u blizini mogu čuti slabo curenje zvuka.",
+    "specs": {
+      "driverSize": "bone conduction transducer",
+      "noiseCancellation": "none",
+      "batteryLife": 8,
+      "connectivity": "Bluetooth 5.3",
+      "weight": 29,
+      "foldable": "No",
+      "soundProfile": "mid-forward",
+      "micQuality": "good",
+      "formFactor": "bone-conduction"
+    },
+    "pros": [
+      "Uši ostaju potpuno otvorene za punu svest o okruženju",
+      "Ultralagane sa 29 g sa sigurnim titanskim obuhvatnim prileganjem",
+      "IP67 vodootporni rejting podnosi kišu, znoj i brzo ispiranje",
+      "Idealne za trčanje na otvorenom, biciklizam i bezbedno putovanje"
+    ],
+    "cons": [
+      "Bas odziv je značajno slabiji od tradicionalnih slušalica",
+      "Zvuk curi ka ljudima u blizini pri umerenim i visokim jačinama",
+      "Kvalitet zvuka deluje limeno u poređenju sa in-ear ili over-ear opcijama"
+    ],
+    "tags": ["bone-conduction", "open-ear", "sport", "safety", "outdoor", "lightweight"]
+  },
+  {
+    "id": "headphones-011",
+    "name": "PixelVision SilentBuds Pro",
+    "brand": "PixelVision",
+    "category": "headphones",
+    "price": 249,
+    "imageUrl": "/images/products/headphones-011.jpg",
+    "rating": 4.4,
+    "reviewCount": 621,
+    "summary": "Premijum bežične bubice sa adaptivnim ANC-om, podrškom za hi-res zvuk i futrolom sa bežičnim punjenjem.",
+    "description": "PixelVision SilentBuds Pro nude adaptivnu redukciju šuma koja automatski prilagođava intenzitet na osnovu vašeg okruženja, besprekorno prelazeći između tihe kancelarije i bučnog metroa. Podrška za LDAC hi-res zvuk obezbeđuje audiofilski kvalitet strimovanja, a kompaktna futrola sa bežičnim punjenjem pruža ukupno 30 sati baterije. Premijum in-ear prileganje može izazvati nelagodnost kod nekih korisnika tokom dužeg nošenja, a mali format znači da prostornost zvuka ne može da rivalizuje sa over-ear slušalicama.",
+    "specs": {
+      "driverSize": "11 mm dual-driver",
+      "noiseCancellation": "active (adaptive)",
+      "batteryLife": 8,
+      "connectivity": "Bluetooth 5.3 (LDAC), multipoint",
+      "weight": 6,
+      "foldable": "No",
+      "soundProfile": "balanced",
+      "micQuality": "excellent",
+      "formFactor": "in-ear"
+    },
+    "pros": [
+      "Adaptivni ANC se automatski prilagođava vašem okruženju",
+      "LDAC podrška pruža hi-res kvalitet audio strimovanja",
+      "Ukupno 30 sati baterije sa futrolom za bežično punjenje",
+      "Multipoint konekcija se povezuje sa dva uređaja istovremeno"
+    ],
+    "cons": [
+      "In-ear nastavci izazivaju umor uha kod nekih korisnika nakon 2+ sata",
+      "Prostornost zvuka je uska u poređenju sa over-ear slušalicama",
+      "Premijum cena za bežične bubice od 249 $"
+    ],
+    "tags": ["true-wireless", "adaptive-anc", "hi-res", "in-ear", "premium", "multipoint"]
+  },
+  {
+    "id": "headphones-012",
+    "name": "SoundWave MixMaster 200",
+    "brand": "SoundWave",
+    "category": "headphones",
+    "price": 219,
+    "imageUrl": "/images/products/headphones-012.jpg",
+    "rating": 4.3,
+    "reviewCount": 287,
+    "summary": "DJ i monitorske slušalice sa okretnim školjkama, udarnim zvukom i spiralnim kablom za DJ kabinu.",
+    "description": "SoundWave MixMaster 200 su dizajnirane za DJ-eve i živi monitoring, sa zvučnim potpis podešenim za uklapanje ritmova i okretnom školjkom koja čini jednoušni monitoring bez napora. Robusna izrada podnosi napore noćnih DJ setova, a priloženi spiralni kabl se proteže preko kabine bez petljanja. Ravan kabl za studijsku upotrebu je takođe priložen. Zatvoreni dizajn pruža pristojnu izolaciju u glasnim prostorima. Isključivo su žičane bez Bluetooth opcije, a sila stezanja koja ih drži na mestu tokom pokreta glave može delovati tesno tokom dugih sesija.",
+    "specs": {
+      "driverSize": "50 mm",
+      "noiseCancellation": "passive",
+      "batteryLife": 0,
+      "connectivity": "3.5 mm jack, 6.35 mm adapter",
+      "weight": 290,
+      "foldable": "Yes",
+      "soundProfile": "bass-heavy",
+      "micQuality": "none",
+      "formFactor": "over-ear"
+    },
+    "pros": [
+      "Okretne školjke omogućavaju jednoušni monitoring za DJ-eve",
+      "Priloženi spiralni i ravni kablovi pokrivaju upotrebu u kabini i studiju",
+      "Udarni bas i čisti srednji tonovi su podešeni za uklapanje ritmova",
+      "Robusna izrada preživljava svakodnevnu upotrebu u klubovima i na događajima"
+    ],
+    "cons": [
+      "Isključivo žičane — bez Bluetooth-a za ležerno bežično slušanje",
+      "Jaka sila stezanja deluje tesno tokom dugih sesija",
+      "Bez ugrađenog mikrofona za pozive ili glasovni čet"
+    ],
+    "tags": ["dj", "monitoring", "wired", "over-ear", "professional", "bass-heavy"]
+  },
+  {
+    "id": "headphones-013",
+    "name": "AirTech KidSafe Plus",
+    "brand": "AirTech",
+    "category": "headphones",
+    "price": 79,
+    "imageUrl": "/images/products/headphones-013.jpg",
+    "rating": 3.9,
+    "reviewCount": 445,
+    "summary": "Dečije slušalice sa ograničenom jačinom zvuka, izdržljivom šarenom izradom i portom za deljenje za braću i sestre.",
+    "description": "AirTech KidSafe Plus ograničavaju jačinu zvuka na 85 dB radi zaštite sluha u razvoju, ispunjavajući WHO smernice za bezbedno slušanje za decu. Lagani on-ear dizajn ima postavljenu, podesivу traku za glavu koja odgovara deci uzrasta od 4 do 12 godina, a ojačane šarke i fleksibilan ram preživljavaju padove i grubo rukovanje. Ugrađeni port za deljenje omogućava dvoje dece da slušaju sa istog uređaja bez razdvajača. Kvalitet zvuka je adekvatan za crtane filmove, audio knjige i muziku, ali ograničenje jačine i mali drajveri znače da zvuk nema bogatstvo za starije slušaoce.",
+    "specs": {
+      "driverSize": "30 mm",
+      "noiseCancellation": "passive",
+      "batteryLife": 20,
+      "connectivity": "Bluetooth 5.1, 3.5 mm jack",
+      "weight": 150,
+      "foldable": "Yes",
+      "soundProfile": "balanced",
+      "micQuality": "basic",
+      "formFactor": "on-ear"
+    },
+    "pros": [
+      "Ograničenje jačine zvuka na 85 dB štiti dečiji sluh",
+      "Ugrađeni port za deljenje omogućava dvoje dece da slušaju istovremeno",
+      "Izdržljiv, fleksibilan ram preživljava padove i grubu igru",
+      "Lagane sa 150 g i podesive za uzrast od 4 do 12 godina"
+    ],
+    "cons": [
+      "Ograničenje jačine na 85 dB čini da zvuk deluje tiho u bučnim okruženjima",
+      "Mali drajveri od 30 mm proizvode tanak, manje detaljan zvuk",
+      "On-ear prileganje može skliznuti tokom aktivne igre"
+    ],
+    "tags": ["kids", "volume-limited", "safe-listening", "durable", "on-ear", "budget"]
+  },
+  {
+    "id": "headphones-014",
+    "name": "NovaByte StrikeComm 7",
+    "brand": "NovaByte",
+    "category": "headphones",
+    "price": 199,
+    "imageUrl": "/images/products/headphones-014.jpg",
+    "rating": 4.2,
+    "reviewCount": 394,
+    "summary": "Bežični gejming hedset sa nisko-latentnom 2,4 GHz konekcijom, surround zvukom i uvlačivim boom mikrofonom.",
+    "description": "NovaByte StrikeComm 7 je napravljen za PC i konzolne gejmere kojima treba pouzdan, bežični zvuk bez kašnjenja tokom kompetitivnih mečeva. 2,4 GHz dongl pruža latenciju ispod 20 ms koju Bluetooth ne može da postigne, a virtuelni 7.1 surround zvučni sistem pomaže u lociranju neprijateljskih koraka. Uvlačivi boom mikrofon sa redukcijom šuma obezbeđuje jasnu timsku komunikaciju. Gejming dizajn i RGB osvetljenje deluju neprimereno van gejminga, a zatvorene školjke zadržavaju toplotu tokom dugih sesija.",
+    "specs": {
+      "driverSize": "50 mm",
+      "noiseCancellation": "passive",
+      "batteryLife": 18,
+      "connectivity": "2.4 GHz wireless dongle, Bluetooth 5.2, 3.5 mm jack",
+      "weight": 310,
+      "foldable": "No",
+      "soundProfile": "bass-heavy",
+      "micQuality": "excellent",
+      "formFactor": "over-ear"
+    },
+    "pros": [
+      "Latencija ispod 20 ms preko 2,4 GHz dongla za kompetitivni gejming",
+      "Virtuelni 7.1 surround zvuk pomaže u lociranju zvučnih signala u igri",
+      "Uvlačivi boom mikrofon sa redukcijom šuma za jasnu komunikaciju",
+      "Kompatibilan sa PC-jem, PlayStation-om i Switch-om preko dongla ili 3,5 mm priključka"
+    ],
+    "cons": [
+      "Teške sa 310 g, a zatvorene školjke zadržavaju toplotu tokom maratonskih sesija",
+      "Gejming dizajn sa RGB osvetljenjem ne odgovara svakodnevnoj javnoj upotrebi",
+      "Bas-pojačano podešavanje je manje precizno za muziku i filmove"
+    ],
+    "tags": ["gaming", "wireless", "low-latency", "surround-sound", "over-ear", "boom-mic"]
+  },
+  {
+    "id": "headphones-015",
+    "name": "PixelVision DreamBand S",
+    "brand": "PixelVision",
+    "category": "headphones",
+    "price": 129,
+    "imageUrl": "/images/products/headphones-015.jpg",
+    "rating": 3.9,
+    "reviewCount": 312,
+    "summary": "Ultratanke slušalice za spavanje ugrađene u meku traku za glavu za udobno spavanje na boku uz beli šum ili meditativne zapise.",
+    "description": "PixelVision DreamBand S ugrađuju ravne, tanke zvučnike u traku od prozračnog materijala, omogućavajući vam da zaspite uz muziku, podkaste ili beli šum bez nelagodnosti od bubica koje se upiru u jastuk. Automatski tajmer za isključivanje i Bluetooth konekcija sa pratećom aplikacijom čine ih namenski izgrađenim pomagalom za spavanje. Ultratanki zvučnici daju prioritet udobnosti nad kvalitetom zvuka, pa muzika zvuči prigušeno i nema basa u poređenju sa standardnim slušalicama. Dizajnirane su isključivo za spavanje i meditaciju — nisu održiva opcija za svakodnevno slušanje.",
+    "specs": {
+      "driverSize": "14 mm flat speaker",
+      "noiseCancellation": "passive",
+      "batteryLife": 10,
+      "connectivity": "Bluetooth 5.2",
+      "weight": 45,
+      "foldable": "No",
+      "soundProfile": "mid-forward",
+      "micQuality": "none",
+      "formFactor": "headband"
+    },
+    "pros": [
+      "Tanki zvučnici su udobni za spavanje na boku i leđima",
+      "Prozračna traka za glavu ostaje hladna tokom cele noći",
+      "Automatski tajmer za isključivanje čuva bateriju nakon što zaspite",
+      "Baterija od 10 sati traje celu noć sa vremenom na rezervi"
+    ],
+    "cons": [
+      "Kvalitet zvuka je prigušen i nema basa — nije za slušanje muzike",
+      "Traka za glavu može da se pomeri ili sklizne tokom nemirnog sna",
+      "Bez mikrofona — ne može se koristiti za pozive ili glasovne komande"
+    ],
+    "tags": ["sleep", "meditation", "headband", "comfort", "white-noise", "bluetooth"]
+  }
+]
